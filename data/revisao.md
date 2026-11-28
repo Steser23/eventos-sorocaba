@@ -1,6 +1,6 @@
 # Eventos para revisar
 
-Atualizado em 2026-11-27. 101 eventos futuros aguardando revisão.
+Atualizado em 2026-11-28. 92 eventos futuros aguardando revisão.
 Confiança **baixa** = data ou local incertos: confira na fonte antes de aprovar.
 
 | Data | Horário | Evento | Local | Cidade | Preço | Confiança | Fonte |
@@ -47,24 +47,15 @@ Confiança **baixa** = data ou local incertos: confira na fonte antes de aprovar
 | 2026-11-01 | 15:30 | Lugares de brincar — Com educadores de atividades infantojuvenis | Sesc Sorocaba | Sorocaba | Grátis | alta | [sesc](https://www.sescsp.org.br/programacao/lugares-de-brincar-11) |
 | 2026-11-01 | 10:00 | Manhãs de práticas corporais: Hatha yoga — Com educadores de atividades físico-esportivas | Sesc Sorocaba | Sorocaba | Grátis | alta | [sesc](https://www.sescsp.org.br/programacao/manhas-de-praticas-corporais-hatha-yoga) |
 | 2026-11-01 | 18:30 | Praião para a família — Com educadores de atividades físico-esportivas | Sesc Sorocaba | Sorocaba | Grátis | alta | [sesc](https://www.sescsp.org.br/programacao/praiao-para-a-familia-6) |
-| 2026-11-12 | 08:00 | O Hip-Hop na Capital da Música | Centro Cultural de Tatuí – Edifício Alvorada | Tatuí | Grátis | alta | [band](https://www.band.com.br/entretenimento/agenda-cultural-sorocaba-1111) |
 | 2026-11-15 | 13:00 | Batucada de primeira — Com Macamba N'Goma, grupo afro-indígena de arte-educação | Sesc Sorocaba | Sorocaba | Grátis | alta | [sesc](https://www.sescsp.org.br/programacao/batucada-de-primeira) |
 | 2026-11-19 | 10:00 | Criações e Reproduções – Impressões em Giz Pastel | Pátio Cianê Shopping, Bloco B | Sorocaba | Grátis | baixa | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-19-11) |
 | 2026-11-19 | 10:00 | João de Camargo, um Líder para Libertação | Pátio Cianê Shopping, Bloco B | Sorocaba | Grátis | baixa | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-19-11) |
 | 2026-11-19 | 10:00 | Mostra de Renda Renascença | Pátio Cianê Shopping, Bloco B, Piso 1 | Sorocaba | Grátis | alta | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-19-11) |
 | 2026-11-19 | 19:00 | Natal Luz na Praça | Praça do Jardim Magnólia | Sorocaba | Grátis | baixa | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-19-11) |
-| 2026-11-19 | 08:00 | O Hip-Hop na Capital da Música | Centro Cultural de Tatuí – Edifício Alvorada | Tatuí | Grátis | alta | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-19-11) |
 | 2026-11-19 | 12:00 | O Pequeno Príncipe – 80 Anos | Iguatemi Esplanada, Ala Sul | Votorantim | R$ 20 a R$ 50 | baixa | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-19-11) |
 | 2026-11-26 | 19:00 | Natal Luz na Praça | Praça do Jardim Magnólia | Sorocaba | Grátis | baixa | [band](https://www.band.com.br/entretenimento/shows-de-natanzinho-lima-e-rey-vaqueiro-agitam-fim-de-semana-em-sorocaba) |
 | 2026-11-26 | 19:00 | Trem Iluminado de Sorocaba | Estação Paula Souza | Sorocaba | R$ 35 | baixa | [band](https://www.band.com.br/entretenimento/shows-de-natanzinho-lima-e-rey-vaqueiro-agitam-fim-de-semana-em-sorocaba) |
-| 2026-11-27 | 19:00 | Como Ouvir Música Clássica – Clara Schumann | Unesp Sorocaba | Sorocaba | Grátis | alta | [band](https://www.band.com.br/entretenimento/shows-de-natanzinho-lima-e-rey-vaqueiro-agitam-fim-de-semana-em-sorocaba) |
-| 2026-11-27 | 22:00 | Deco Machado - Testemunha de Oxalá | Black House Clube de Comédia | Sorocaba | A partir de R$ 24 | alta | [band](https://www.band.com.br/entretenimento/shows-de-natanzinho-lima-e-rey-vaqueiro-agitam-fim-de-semana-em-sorocaba) |
-| 2026-11-27 | 14:30 | Exibição de O Menino e o Mundo | Biblioteca Municipal “Jorge Guilherme Senger” | Sorocaba | Grátis | alta | [band](https://www.band.com.br/entretenimento/shows-de-natanzinho-lima-e-rey-vaqueiro-agitam-fim-de-semana-em-sorocaba) |
-| 2026-11-27 | 20:00 | Ivyson | Sesc Sorocaba | Sorocaba |  | alta | [sesc](https://www.sescsp.org.br/programacao/ivyson-7) |
-| 2026-11-27 | 20:00 | Ivyson no Sesc Sorocaba | Sesc Sorocaba | Sorocaba | R$ 15 a R$ 50 | alta | [band](https://www.band.com.br/entretenimento/shows-de-natanzinho-lima-e-rey-vaqueiro-agitam-fim-de-semana-em-sorocaba) |
 | 2026-11-27 | 18:00 | Japa & Rock Food Festival | Parque das Águas | Sorocaba | Grátis | alta | [band](https://www.band.com.br/entretenimento/shows-de-natanzinho-lima-e-rey-vaqueiro-agitam-fim-de-semana-em-sorocaba) |
-| 2026-11-27 | 20:00 | Netto Tomaz & Jansen Serra no Black House | Black House Clube de Comédia | Sorocaba | A partir de R$ 21 | alta | [band](https://www.band.com.br/entretenimento/shows-de-natanzinho-lima-e-rey-vaqueiro-agitam-fim-de-semana-em-sorocaba) |
-| 2026-11-27 | 15:00 | Piá e os Quintais da Imaginação | Teatro do Sesi Itapetininga | Itapetininga | Grátis | alta | [band](https://www.band.com.br/entretenimento/shows-de-natanzinho-lima-e-rey-vaqueiro-agitam-fim-de-semana-em-sorocaba) |
 | 2026-11-28 | 16:00 | A Magia da Poesia Cantada e Declamada | Foyer do Teatro do Sesi Itapetininga | Itapetininga | Grátis | alta | [band](https://www.band.com.br/entretenimento/shows-de-natanzinho-lima-e-rey-vaqueiro-agitam-fim-de-semana-em-sorocaba) |
 | 2026-11-28 | 17:00 | Clube de leitura - Apolinária, de Bianca Santana — Com Lourdes Lieje, produtora cultural e mediadora de leitura | Sesc Sorocaba | Sorocaba | Grátis | alta | [sesc](https://www.sescsp.org.br/programacao/clube-de-leitura-apolinaria-de-bianca-santana) |
 | 2026-11-28 | 16:00 | Customizando bonecas negras — Com Gleice Sales, educadora de tecnologias e artes | Sesc Sorocaba | Sorocaba | Grátis | alta | [sesc](https://www.sescsp.org.br/programacao/customizando-bonecas-negras) |
