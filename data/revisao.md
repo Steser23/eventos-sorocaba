@@ -1,6 +1,6 @@
 # Eventos para revisar
 
-Atualizado em 2026-11-28. 92 eventos futuros aguardando revisão.
+Atualizado em 2026-11-29. 77 eventos futuros aguardando revisão.
 Confiança **baixa** = data ou local incertos: confira na fonte antes de aprovar.
 
 | Data | Horário | Evento | Local | Cidade | Preço | Confiança | Fonte |
@@ -56,25 +56,9 @@ Confiança **baixa** = data ou local incertos: confira na fonte antes de aprovar
 | 2026-11-26 | 19:00 | Natal Luz na Praça | Praça do Jardim Magnólia | Sorocaba | Grátis | baixa | [band](https://www.band.com.br/entretenimento/shows-de-natanzinho-lima-e-rey-vaqueiro-agitam-fim-de-semana-em-sorocaba) |
 | 2026-11-26 | 19:00 | Trem Iluminado de Sorocaba | Estação Paula Souza | Sorocaba | R$ 35 | baixa | [band](https://www.band.com.br/entretenimento/shows-de-natanzinho-lima-e-rey-vaqueiro-agitam-fim-de-semana-em-sorocaba) |
 | 2026-11-27 | 18:00 | Japa & Rock Food Festival | Parque das Águas | Sorocaba | Grátis | alta | [band](https://www.band.com.br/entretenimento/shows-de-natanzinho-lima-e-rey-vaqueiro-agitam-fim-de-semana-em-sorocaba) |
-| 2026-11-28 | 16:00 | A Magia da Poesia Cantada e Declamada | Foyer do Teatro do Sesi Itapetininga | Itapetininga | Grátis | alta | [band](https://www.band.com.br/entretenimento/shows-de-natanzinho-lima-e-rey-vaqueiro-agitam-fim-de-semana-em-sorocaba) |
-| 2026-11-28 | 17:00 | Clube de leitura - Apolinária, de Bianca Santana — Com Lourdes Lieje, produtora cultural e mediadora de leitura | Sesc Sorocaba | Sorocaba | Grátis | alta | [sesc](https://www.sescsp.org.br/programacao/clube-de-leitura-apolinaria-de-bianca-santana) |
-| 2026-11-28 | 16:00 | Customizando bonecas negras — Com Gleice Sales, educadora de tecnologias e artes | Sesc Sorocaba | Sorocaba | Grátis | alta | [sesc](https://www.sescsp.org.br/programacao/customizando-bonecas-negras) |
 | 2026-11-28 | 15:30 | Deriva cênica – De como os corpos podem substituir as ideias | Sesc Sorocaba (Saída) | Sorocaba | Grátis | alta | [band](https://www.band.com.br/entretenimento/shows-de-natanzinho-lima-e-rey-vaqueiro-agitam-fim-de-semana-em-sorocaba) |
 | 2026-11-28 | 17:30 | Deriva cênica: De como os corpos podem substituir as ideias — Com Teatro Kunyn | Sesc Sorocaba | Sorocaba | Grátis | alta | [sesc](https://www.sescsp.org.br/programacao/deriva-cenica-de-como-os-corpos-podem-substituir-as-ideias) |
-| 2026-11-28 | 15:00 | Deriva performativa – Asfalto rasgado | Sesc Sorocaba (Saída) | Sorocaba | Grátis | alta | [band](https://www.band.com.br/entretenimento/shows-de-natanzinho-lima-e-rey-vaqueiro-agitam-fim-de-semana-em-sorocaba) |
-| 2026-11-28 | 17:00 | Deriva performativa: Asfalto rasgado — Com Uýra Sodoma | Sesc Sorocaba | Sorocaba | Grátis | alta | [sesc](https://www.sescsp.org.br/programacao/deriva-performativa-asfalto-rasgado) |
-| 2026-11-28 | 20:00 | DesiRée Beck - Ni Activa, Ni Pasiva | Black House Clube de Comédia | Sorocaba | A partir de R$ 30 | alta | [band](https://www.band.com.br/entretenimento/shows-de-natanzinho-lima-e-rey-vaqueiro-agitam-fim-de-semana-em-sorocaba) |
-| 2026-11-28 | 09:00 | Feira de Troca de Livros - Sesi Votorantim | Área de Eventos do Sesi Votorantim | Votorantim | Grátis | alta | [band](https://www.band.com.br/entretenimento/shows-de-natanzinho-lima-e-rey-vaqueiro-agitam-fim-de-semana-em-sorocaba) |
 | 2026-11-28 | 12:00 | Libras pintadas: arte e língua de sinais — Com Jéssica Iara e Priscila Campos, mediadoras educacionais, professoras e intérpretes de Libras | Sesc Sorocaba | Sorocaba | Grátis | alta | [sesc](https://www.sescsp.org.br/programacao/libras-pintadas-arte-e-lingua-de-sinais) |
-| 2026-11-28 | 21:00 | Natanzinho Lima e Rey Vaqueiro em Sorocaba | Uzna | Sorocaba | A partir de R$ 129 + taxas | alta | [band](https://www.band.com.br/entretenimento/shows-de-natanzinho-lima-e-rey-vaqueiro-agitam-fim-de-semana-em-sorocaba) |
-| 2026-11-28 | 10:30 | Passarinhos: como sobrevivem? | Sesc Sorocaba | Sorocaba | Grátis | alta | [band](https://www.band.com.br/entretenimento/shows-de-natanzinho-lima-e-rey-vaqueiro-agitam-fim-de-semana-em-sorocaba) |
-| 2026-11-28 | 12:30 | Passarinhos: como sobrevivem? — Com Giulia Passarinha, bióloga | Sesc Sorocaba | Sorocaba | Grátis | alta | [sesc](https://www.sescsp.org.br/programacao/passarinhos-como-sobrevivem) |
-| 2026-11-28 | 16:00 | Samba de Norte a Sul | CAT Centro Qualidade de Vida | Tatuí | Grátis | alta | [band](https://www.band.com.br/entretenimento/shows-de-natanzinho-lima-e-rey-vaqueiro-agitam-fim-de-semana-em-sorocaba) |
-| 2026-11-28 | 22:00 | Se Vira Nos 5 - Com 10 Comediantes | Black House Clube de Comédia | Sorocaba | A partir de R$ 5 | alta | [band](https://www.band.com.br/entretenimento/shows-de-natanzinho-lima-e-rey-vaqueiro-agitam-fim-de-semana-em-sorocaba) |
-| 2026-11-28 | 20:00 | Show Afro e Outros Sambas | Teatro do Sesi Itapetininga | Itapetininga | Grátis | alta | [band](https://www.band.com.br/entretenimento/shows-de-natanzinho-lima-e-rey-vaqueiro-agitam-fim-de-semana-em-sorocaba) |
-| 2026-11-28 | 20:00 | Tributo aos meus heróis musicais | Teatro do SESI Sorocaba | Sorocaba | Grátis | alta | [sesi](https://www.sesisp.org.br/evento/42ced32e-f71d-45ab-afc1-19b01d626da0/tributo-aos-meus-herois-musicais) |
-| 2026-11-28 | 16:00 | Vai! Vai! Vai!!! | Sesc Sorocaba | Sorocaba | Grátis | alta | [band](https://www.band.com.br/entretenimento/shows-de-natanzinho-lima-e-rey-vaqueiro-agitam-fim-de-semana-em-sorocaba) |
-| 2026-11-28 | 17:00 | Vai! Vai!! Vai!!! — Com Antonio Mendoza, o payaso Chungo Malungo | Sesc Sorocaba | Sorocaba | Grátis | alta | [sesc](https://www.sescsp.org.br/programacao/vai-vai-vai) |
 | 2026-11-29 | 10:00 | A Fada do Dente (Animação) | Teatro do SESI Itapetininga | Itapetininga | Grátis | alta | [band](https://www.band.com.br/entretenimento/shows-de-natanzinho-lima-e-rey-vaqueiro-agitam-fim-de-semana-em-sorocaba) |
 | 2026-11-29 | 10:30 | Enxergando como um passarinho | Sesc Sorocaba | Sorocaba | Grátis | alta | [band](https://www.band.com.br/entretenimento/shows-de-natanzinho-lima-e-rey-vaqueiro-agitam-fim-de-semana-em-sorocaba) |
 | 2026-11-29 | 12:30 | Enxergando como um passarinho — Com Giulia Passarinha, bióloga | Sesc Sorocaba | Sorocaba | Grátis | alta | [sesc](https://www.sescsp.org.br/programacao/enxergando-como-um-passarinho) |
@@ -97,3 +81,4 @@ Confiança **baixa** = data ou local incertos: confira na fonte antes de aprovar
 | 2026-12-09 | 23:59 | Tradições Caiçaras - Paraty (RJ) | Sesc Sorocaba | Sorocaba | Grátis | alta | [sesc](https://www.sescsp.org.br/programacao/tradicoes-caicaras-nos-arredores-de-paraty-3) |
 | 2026-12-10 | 20:00 | O Veneno do Teatro | Teatro do SESI Sorocaba | Sorocaba | Grátis | alta | [sesi](https://www.sesisp.org.br/evento/3792b0d7-41e2-45ae-bf67-8d33459b6812/o-veneno-do-teatro) |
 | 2026-12-19 | 19:00 | Parada das Luzes: O Presente Invisível | Ginásio Sesi Sorocaba | Sorocaba | Grátis | alta | [sesi](https://www.sesisp.org.br/evento/e130db67-4d19-4522-a628-62027e827ec9/parada-das-luzes) |
+| 2026-12-31 | 18:10 | Brasil: Fauna e Biomas | SESI Sorocaba | Sorocaba | Grátis | alta | [sesi](https://www.sesisp.org.br/evento/44a45810-219e-445c-a666-b584bafeaa0e/brasil-fauna-e-biomas) |
