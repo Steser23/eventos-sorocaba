@@ -1,6 +1,6 @@
 # Eventos para revisar
 
-Atualizado em 2026-11-29. 77 eventos futuros aguardando revisão.
+Atualizado em 2026-11-30. 55 eventos futuros aguardando revisão.
 Confiança **baixa** = data ou local incertos: confira na fonte antes de aprovar.
 
 | Data | Horário | Evento | Local | Cidade | Preço | Confiança | Fonte |
@@ -42,34 +42,12 @@ Confiança **baixa** = data ou local incertos: confira na fonte antes de aprovar
 | 2026-10-02 | 18:30 | Sinfonia — Com Pierre Souza Fonseca, artista visual | Sesc Sorocaba | Sorocaba | Grátis | alta | [sesc](https://www.sescsp.org.br/programacao/sinfonia-2) |
 | 2026-10-10 | 21:30 | Sinfonia — Com Pierre Souza Fonseca, artista visual | Sesc Sorocaba | Sorocaba | Grátis | alta | [sesc](https://www.sescsp.org.br/programacao/sinfonia-2) |
 | 2026-10-11 | 11:45 | Esporte adulto - Beach Tênis — Com educadores de atividades físico-esportivas | Sesc Sorocaba | Sorocaba | Grátis | alta | [sesc](https://www.sescsp.org.br/programacao/esporte-adulto-beach-tenis) |
-| 2026-11-01 | 12:00 | Faça Você Mesmo _ DIY — Com Célia Harumi e Gleice Sales, educadoras de tecnologias e artes  / Com Tainara Martinsons, especialista em artes gráficas, pintura orgânica e desenho livre (dia 18) | Sesc Sorocaba | Sorocaba | Grátis | alta | [sesc](https://www.sescsp.org.br/programacao/faca-voce-mesmo-_-diy-10) |
-| 2026-11-01 | 13:30 | LUDUS: jogos de precisão — Com Tekokatu Eventos | Sesc Sorocaba | Sorocaba | Grátis | alta | [sesc](https://www.sescsp.org.br/programacao/ludus-jogos-de-precisao) |
-| 2026-11-01 | 15:30 | Lugares de brincar — Com educadores de atividades infantojuvenis | Sesc Sorocaba | Sorocaba | Grátis | alta | [sesc](https://www.sescsp.org.br/programacao/lugares-de-brincar-11) |
-| 2026-11-01 | 10:00 | Manhãs de práticas corporais: Hatha yoga — Com educadores de atividades físico-esportivas | Sesc Sorocaba | Sorocaba | Grátis | alta | [sesc](https://www.sescsp.org.br/programacao/manhas-de-praticas-corporais-hatha-yoga) |
-| 2026-11-01 | 18:30 | Praião para a família — Com educadores de atividades físico-esportivas | Sesc Sorocaba | Sorocaba | Grátis | alta | [sesc](https://www.sescsp.org.br/programacao/praiao-para-a-familia-6) |
-| 2026-11-15 | 13:00 | Batucada de primeira — Com Macamba N'Goma, grupo afro-indígena de arte-educação | Sesc Sorocaba | Sorocaba | Grátis | alta | [sesc](https://www.sescsp.org.br/programacao/batucada-de-primeira) |
 | 2026-11-19 | 10:00 | Criações e Reproduções – Impressões em Giz Pastel | Pátio Cianê Shopping, Bloco B | Sorocaba | Grátis | baixa | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-19-11) |
 | 2026-11-19 | 10:00 | João de Camargo, um Líder para Libertação | Pátio Cianê Shopping, Bloco B | Sorocaba | Grátis | baixa | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-19-11) |
 | 2026-11-19 | 10:00 | Mostra de Renda Renascença | Pátio Cianê Shopping, Bloco B, Piso 1 | Sorocaba | Grátis | alta | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-19-11) |
 | 2026-11-19 | 19:00 | Natal Luz na Praça | Praça do Jardim Magnólia | Sorocaba | Grátis | baixa | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-19-11) |
 | 2026-11-19 | 12:00 | O Pequeno Príncipe – 80 Anos | Iguatemi Esplanada, Ala Sul | Votorantim | R$ 20 a R$ 50 | baixa | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-19-11) |
 | 2026-11-26 | 19:00 | Natal Luz na Praça | Praça do Jardim Magnólia | Sorocaba | Grátis | baixa | [band](https://www.band.com.br/entretenimento/shows-de-natanzinho-lima-e-rey-vaqueiro-agitam-fim-de-semana-em-sorocaba) |
-| 2026-11-26 | 19:00 | Trem Iluminado de Sorocaba | Estação Paula Souza | Sorocaba | R$ 35 | baixa | [band](https://www.band.com.br/entretenimento/shows-de-natanzinho-lima-e-rey-vaqueiro-agitam-fim-de-semana-em-sorocaba) |
-| 2026-11-27 | 18:00 | Japa & Rock Food Festival | Parque das Águas | Sorocaba | Grátis | alta | [band](https://www.band.com.br/entretenimento/shows-de-natanzinho-lima-e-rey-vaqueiro-agitam-fim-de-semana-em-sorocaba) |
-| 2026-11-28 | 15:30 | Deriva cênica – De como os corpos podem substituir as ideias | Sesc Sorocaba (Saída) | Sorocaba | Grátis | alta | [band](https://www.band.com.br/entretenimento/shows-de-natanzinho-lima-e-rey-vaqueiro-agitam-fim-de-semana-em-sorocaba) |
-| 2026-11-28 | 17:30 | Deriva cênica: De como os corpos podem substituir as ideias — Com Teatro Kunyn | Sesc Sorocaba | Sorocaba | Grátis | alta | [sesc](https://www.sescsp.org.br/programacao/deriva-cenica-de-como-os-corpos-podem-substituir-as-ideias) |
-| 2026-11-28 | 12:00 | Libras pintadas: arte e língua de sinais — Com Jéssica Iara e Priscila Campos, mediadoras educacionais, professoras e intérpretes de Libras | Sesc Sorocaba | Sorocaba | Grátis | alta | [sesc](https://www.sescsp.org.br/programacao/libras-pintadas-arte-e-lingua-de-sinais) |
-| 2026-11-29 | 10:00 | A Fada do Dente (Animação) | Teatro do SESI Itapetininga | Itapetininga | Grátis | alta | [band](https://www.band.com.br/entretenimento/shows-de-natanzinho-lima-e-rey-vaqueiro-agitam-fim-de-semana-em-sorocaba) |
-| 2026-11-29 | 10:30 | Enxergando como um passarinho | Sesc Sorocaba | Sorocaba | Grátis | alta | [band](https://www.band.com.br/entretenimento/shows-de-natanzinho-lima-e-rey-vaqueiro-agitam-fim-de-semana-em-sorocaba) |
-| 2026-11-29 | 12:30 | Enxergando como um passarinho — Com Giulia Passarinha, bióloga | Sesc Sorocaba | Sorocaba | Grátis | alta | [sesc](https://www.sescsp.org.br/programacao/enxergando-como-um-passarinho) |
-| 2026-11-29 | 08:30 | Festival de Ginástica Artística | Ginásio Sesi Sorocaba | Sorocaba | Grátis | alta | [sesi](https://www.sesisp.org.br/evento/7d5da9fd-6afa-4ea4-9ba5-8ff56ea80597/festival-de-ginastica-artistica) |
-| 2026-11-29 | 19:00 | Frankenstein | Teatro Escola Mario Persico | Sorocaba | R$ 25 | alta | [band](https://www.band.com.br/entretenimento/shows-de-natanzinho-lima-e-rey-vaqueiro-agitam-fim-de-semana-em-sorocaba) |
-| 2026-11-29 | 18:00 | Furacão — Com Amok Teatro | Sesc Sorocaba | Sorocaba | Grátis | alta | [sesc](https://www.sescsp.org.br/programacao/furacao-2) |
-| 2026-11-29 | 16:00 | Ilhado | Teatro do Sesi Itapetininga | Itapetininga | Grátis | alta | [band](https://www.band.com.br/entretenimento/shows-de-natanzinho-lima-e-rey-vaqueiro-agitam-fim-de-semana-em-sorocaba) |
-| 2026-11-29 | 15:00 | Olelê brincando Bantu — Com Fabio Mukanya, pesquisador, músico e arte-educador | Sesc Sorocaba | Sorocaba | Grátis | alta | [sesc](https://www.sescsp.org.br/programacao/olele-brincando-bantu) |
-| 2026-11-29 | 16:00 | Pé no chão, boca no verso | Sesc Sorocaba | Sorocaba | Grátis | alta | [band](https://www.band.com.br/entretenimento/shows-de-natanzinho-lima-e-rey-vaqueiro-agitam-fim-de-semana-em-sorocaba) |
-| 2026-11-29 | 17:00 | Pé no chão, boca no verso — Com Xirê de Quintal | Sesc Sorocaba | Sorocaba | Grátis | alta | [sesc](https://www.sescsp.org.br/programacao/pe-no-chao-boca-no-verso) |
-| 2026-11-29 | 09:30 | Sarau Café com Pretos – 10 anos | Museu da Cidade de Salto | Salto | Grátis | alta | [band](https://www.band.com.br/entretenimento/shows-de-natanzinho-lima-e-rey-vaqueiro-agitam-fim-de-semana-em-sorocaba) |
 | 2026-11-30 | 21:00 | O Casarão da Rainha Fantasma - Isabella Beninca | SESI Sorocaba | Sorocaba | Grátis | alta | [sesi](https://www.sesisp.org.br/evento/a16ec4c2-0d7c-415c-8440-864b8a263509/o-casarao-da-rainha-fantasma) |
 | 2026-12-03 | 20:00 | Sob a jaqueira dos desassossegos | Teatro do SESI Sorocaba | Sorocaba | Grátis | alta | [sesi](https://www.sesisp.org.br/evento/79f8b845-ea39-41ac-a973-45c7ad0c4f0d/sob-a-jaqueira-dos-desassossegos) |
 | 2026-12-05 | 20:00 | Hybris | Teatro do SESI Sorocaba | Sorocaba | Grátis | alta | [sesi](https://www.sesisp.org.br/evento/fbd06fd8-a25c-4688-8c59-35849ec06630/hybris) |
