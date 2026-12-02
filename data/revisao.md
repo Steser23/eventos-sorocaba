@@ -1,6 +1,6 @@
 # Eventos para revisar
 
-Atualizado em 2026-11-30. 55 eventos futuros aguardando revisão.
+Atualizado em 2026-12-02. 54 eventos futuros aguardando revisão.
 Confiança **baixa** = data ou local incertos: confira na fonte antes de aprovar.
 
 | Data | Horário | Evento | Local | Cidade | Preço | Confiança | Fonte |
@@ -48,7 +48,6 @@ Confiança **baixa** = data ou local incertos: confira na fonte antes de aprovar
 | 2026-11-19 | 19:00 | Natal Luz na Praça | Praça do Jardim Magnólia | Sorocaba | Grátis | baixa | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-19-11) |
 | 2026-11-19 | 12:00 | O Pequeno Príncipe – 80 Anos | Iguatemi Esplanada, Ala Sul | Votorantim | R$ 20 a R$ 50 | baixa | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-19-11) |
 | 2026-11-26 | 19:00 | Natal Luz na Praça | Praça do Jardim Magnólia | Sorocaba | Grátis | baixa | [band](https://www.band.com.br/entretenimento/shows-de-natanzinho-lima-e-rey-vaqueiro-agitam-fim-de-semana-em-sorocaba) |
-| 2026-11-30 | 21:00 | O Casarão da Rainha Fantasma - Isabella Beninca | SESI Sorocaba | Sorocaba | Grátis | alta | [sesi](https://www.sesisp.org.br/evento/a16ec4c2-0d7c-415c-8440-864b8a263509/o-casarao-da-rainha-fantasma) |
 | 2026-12-03 | 20:00 | Sob a jaqueira dos desassossegos | Teatro do SESI Sorocaba | Sorocaba | Grátis | alta | [sesi](https://www.sesisp.org.br/evento/79f8b845-ea39-41ac-a973-45c7ad0c4f0d/sob-a-jaqueira-dos-desassossegos) |
 | 2026-12-05 | 20:00 | Hybris | Teatro do SESI Sorocaba | Sorocaba | Grátis | alta | [sesi](https://www.sesisp.org.br/evento/fbd06fd8-a25c-4688-8c59-35849ec06630/hybris) |
 | 2026-12-05 | 16:00 | SONHO DOURADO: A rádio que encanta você | Teatro do SESI Sorocaba | Sorocaba | Grátis | alta | [sesi](https://www.sesisp.org.br/evento/36f2bdb5-a2db-4624-b2f7-dfc38ffaf082/sonho-dourado-a-radio-que-encanta-voce) |
