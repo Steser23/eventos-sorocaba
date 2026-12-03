@@ -1,6 +1,6 @@
 # Eventos para revisar
 
-Atualizado em 2026-12-02. 54 eventos futuros aguardando revisão.
+Atualizado em 2026-12-03. 55 eventos futuros aguardando revisão.
 Confiança **baixa** = data ou local incertos: confira na fonte antes de aprovar.
 
 | Data | Horário | Evento | Local | Cidade | Preço | Confiança | Fonte |
@@ -21,6 +21,7 @@ Confiança **baixa** = data ou local incertos: confira na fonte antes de aprovar
 | 2026-05-12 | 10:15 | Práticas Aquáticas - a partir de 12 anos — Com educadores de atividades físico-esportivas | Sesc Sorocaba | Sorocaba | Grátis | alta | [sesc](https://www.sescsp.org.br/programacao/praticas-aquaticas-10) |
 | 2026-05-23 | 11:30 | Esporte Adulto - Triatlon — Com educadores de atividades físico-esportivas | Sesc Sorocaba | Sorocaba | Grátis | alta | [sesc](https://www.sescsp.org.br/programacao/esporte-adulto-triatlon) |
 | 2026-05-27 | 18:00 | Programa Juventudes #Tah Ligado 2026 no Sesc Sorocaba — Com educadores de atividades infantojuvenis | Sesc Sorocaba | Sorocaba | Grátis | alta | [sesc](https://www.sescsp.org.br/programacao/juventudes-5) |
+| 2026-05-29 | 10:00 | Exposição: Um olhar para o mundo - Adrianna eu | Centro Cultural SESI Sorocaba | Sorocaba | Grátis | alta | [sesi](https://www.sesisp.org.br/evento/5e086628-b080-46f7-8260-becbf5bd3acb/um-olhar-para-o-mundo) |
 | 2026-09-11 | 18:00 | Programa Curumim 2026 no Sesc Sorocaba — Com educadores de atividades infantojuvenis | Sesc Sorocaba | Sorocaba | Grátis | alta | [sesc](https://www.sescsp.org.br/programacao/programa-curumim-2026-no-sesc-sorocaba) |
 | 2026-09-12 | 18:30 | Basquete misto — Com mediação de equipe Sesc. | Sesc Sorocaba | Sorocaba | Grátis | alta | [sesc](https://www.sescsp.org.br/programacao/basquete-11) |
 | 2026-09-12 | 18:30 | Futsal misto — Com mediação de equipe Sesc. | Sesc Sorocaba | Sorocaba | Grátis | alta | [sesc](https://www.sescsp.org.br/programacao/futsal-15) |
