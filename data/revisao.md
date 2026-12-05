@@ -1,6 +1,6 @@
 # Eventos para revisar
 
-Atualizado em 2026-12-04. 90 eventos futuros aguardando revisão.
+Atualizado em 2026-12-05. 79 eventos futuros aguardando revisão.
 Confiança **baixa** = data ou local incertos: confira na fonte antes de aprovar.
 
 | Data | Horário | Evento | Local | Cidade | Preço | Confiança | Fonte |
@@ -20,9 +20,7 @@ Confiança **baixa** = data ou local incertos: confira na fonte antes de aprovar
 | 2026-05-12 | 19:30 | Práticas Aquáticas - 6 a 12 anos — Com educadores de atividades físico-esportivas | Sesc Sorocaba | Sorocaba | Grátis | alta | [sesc](https://www.sescsp.org.br/programacao/praticas-aquaticas-9) |
 | 2026-05-12 | 10:15 | Práticas Aquáticas - a partir de 12 anos — Com educadores de atividades físico-esportivas | Sesc Sorocaba | Sorocaba | Grátis | alta | [sesc](https://www.sescsp.org.br/programacao/praticas-aquaticas-10) |
 | 2026-05-23 | 11:30 | Esporte Adulto - Triatlon — Com educadores de atividades físico-esportivas | Sesc Sorocaba | Sorocaba | Grátis | alta | [sesc](https://www.sescsp.org.br/programacao/esporte-adulto-triatlon) |
-| 2026-05-27 | 18:00 | Programa Juventudes #Tah Ligado 2026 no Sesc Sorocaba — Com educadores de atividades infantojuvenis | Sesc Sorocaba | Sorocaba | Grátis | alta | [sesc](https://www.sescsp.org.br/programacao/juventudes-5) |
 | 2026-05-29 | 10:00 | Exposição: Um olhar para o mundo - Adrianna eu | Centro Cultural SESI Sorocaba | Sorocaba | Grátis | alta | [sesi](https://www.sesisp.org.br/evento/5e086628-b080-46f7-8260-becbf5bd3acb/um-olhar-para-o-mundo) |
-| 2026-09-11 | 18:00 | Programa Curumim 2026 no Sesc Sorocaba — Com educadores de atividades infantojuvenis | Sesc Sorocaba | Sorocaba | Grátis | alta | [sesc](https://www.sescsp.org.br/programacao/programa-curumim-2026-no-sesc-sorocaba) |
 | 2026-09-12 | 18:30 | Basquete misto — Com mediação de equipe Sesc. | Sesc Sorocaba | Sorocaba | Grátis | alta | [sesc](https://www.sescsp.org.br/programacao/basquete-11) |
 | 2026-09-12 | 18:30 | Futsal misto — Com mediação de equipe Sesc. | Sesc Sorocaba | Sorocaba | Grátis | alta | [sesc](https://www.sescsp.org.br/programacao/futsal-15) |
 | 2026-09-12 | 15:45 | Vôlei de Areia | Sesc Sorocaba | Sorocaba | Grátis | alta | [sesc](https://www.sescsp.org.br/programacao/volei-de-areia-3) |
@@ -52,19 +50,9 @@ Confiança **baixa** = data ou local incertos: confira na fonte antes de aprovar
 | 2026-12-03 | 11:00 | 21ª Exposição de Presépios de Itu | Espaço Fábrica São Luiz | Itu | Grátis | baixa | [band](https://www.band.com.br/entretenimento/agenda-cultural-sorocaba-312) |
 | 2026-12-03 | 19:00 | Natal Luz na Praça | Praça do Jardim Magnólia | Sorocaba | Grátis | baixa | [band](https://www.band.com.br/entretenimento/agenda-cultural-sorocaba-312) |
 | 2026-12-03 | 12:00 | O Pequeno Príncipe 80 Anos - Experiência Imersiva | Iguatemi Esplanada, Ala Sul, piso terraço, Espaço de Eventos | Votorantim | R$ 40 (inteira) e R$ 20 (meia) de terça a sexta; R$ 50 (inteira) e R$ 25 (meia) aos fins de semana e feriados | baixa | [band](https://www.band.com.br/entretenimento/agenda-cultural-sorocaba-312) |
-| 2026-12-03 | 20:00 | Sob a jaqueira dos desassossegos | Teatro do SESI Sorocaba | Sorocaba | Grátis | alta | [sesi](https://www.sesisp.org.br/evento/79f8b845-ea39-41ac-a973-45c7ad0c4f0d/sob-a-jaqueira-dos-desassossegos) |
 | 2026-12-03 | 19:00 | Trem Iluminado de Sorocaba | Estação Paula Souza | Sorocaba | R$ 35 | baixa | [band](https://www.band.com.br/entretenimento/agenda-cultural-sorocaba-312) |
-| 2026-12-04 | 18:30 | BikeCine – Sessão de Cinema ao Ar Livre | Centro Esportivo Jornalista Armando Bacelli | Sorocaba | Grátis | alta | [band](https://www.band.com.br/entretenimento/agenda-cultural-sorocaba-312) |
-| 2026-12-04 | 19:00 | Como Ouvir Música Clássica – Johannes Brahms | Unesp Sorocaba | Sorocaba | Grátis | alta | [band](https://www.band.com.br/entretenimento/agenda-cultural-sorocaba-312) |
 | 2026-12-04 | 15:00 | Escute as Feras | Teatro do Sesi Itapetininga | Itapetininga | Grátis | alta | [band](https://www.band.com.br/entretenimento/agenda-cultural-sorocaba-312) |
-| 2026-12-04 | 23:30 | Matogrosso & Mathias – 50 anos: Pedaço de minha vida | Clube Recreativo União Sorocaba | Sorocaba | a partir de R$ 70 | alta | [band](https://www.band.com.br/entretenimento/agenda-cultural-sorocaba-312) |
 | 2026-12-04 | 18:00 | Natal Iluminado 2026 | Praça Coronel Fernando Prestes e Paço Municipal | Sorocaba | Grátis | alta | [band](https://www.band.com.br/entretenimento/agenda-cultural-sorocaba-312) |
-| 2026-12-04 | 22:00 | Paul Cabannes & Osvaldo | Black House Clube de Comédia | Sorocaba | A partir de R$ 30 | alta | [band](https://www.band.com.br/entretenimento/agenda-cultural-sorocaba-312) |
-| 2026-12-04 | 20:00 | Por Trás do Céu | Centro de Difusão, Criação e Produção Cultural da Dupla Companhia | Tatuí | Grátis | alta | [band](https://www.band.com.br/entretenimento/agenda-cultural-sorocaba-312) |
-| 2026-12-04 | 20:00 | Sob a jaqueira dos desassossegos | Teatro do Sesi Sorocaba | Sorocaba | Grátis | alta | [band](https://www.band.com.br/entretenimento/agenda-cultural-sorocaba-312) |
-| 2026-12-04 | 16:00 | Sonho Dourado: a rádio que encanta você | Teatro do Sesi Sorocaba | Sorocaba | Grátis | alta | [band](https://www.band.com.br/entretenimento/agenda-cultural-sorocaba-312) |
-| 2026-12-04 | 20:00 | Só se fechar os olhos | Sesc Sorocaba | Sorocaba | Grátis | alta | [band](https://www.band.com.br/entretenimento/agenda-cultural-sorocaba-312) |
-| 2026-12-04 | 14:00 | Tati Tagarela Conta: Histórias que minha vó me contou | Biblioteca Municipal Professor Valderez Antonio Bergamo Silva | Salto | Grátis | alta | [band](https://www.band.com.br/entretenimento/agenda-cultural-sorocaba-312) |
 | 2026-12-05 | 20:00 | Bruno Costoli - Não Importa | Black House Clube de Comédia | Sorocaba | A partir de R$ 30 | alta | [band](https://www.band.com.br/entretenimento/agenda-cultural-sorocaba-312) |
 | 2026-12-05 | 16:00 | Em busca do Nariz Dourado | Sesc Sorocaba | Sorocaba | Grátis | alta | [band](https://www.band.com.br/entretenimento/agenda-cultural-sorocaba-312) |
 | 2026-12-05 | 21:00 | Exxqueminha do Felipe Amorim | Uzna | Sorocaba | a partir de R$ 90 | alta | [band](https://www.band.com.br/entretenimento/agenda-cultural-sorocaba-312) |
@@ -91,6 +79,7 @@ Confiança **baixa** = data ou local incertos: confira na fonte antes de aprovar
 | 2026-12-06 | 17:00 | Show Infantil - Ókulos Pókulos | Black House Clube de Comédia | Sorocaba | A partir de R$ 21 | alta | [band](https://www.band.com.br/entretenimento/agenda-cultural-sorocaba-312) |
 | 2026-12-06 | 19:00 | Vendedor de Sonhos: Uma Viagem à Infância | Teatro do SESI Sorocaba | Sorocaba | Grátis | alta | [sesi](https://www.sesisp.org.br/evento/0a6d47b4-8c33-40fb-b1b3-defec6a13287/vendedor-de-sonhos-uma-viagem-a-infancia) |
 | 2026-12-08 | 19:30 | Orquestra Filarmônica Jazz SESI SENAI Sorocaba e Coral Vozes que Cuidam - Uma Noite de Natal | Teatro do SESI Sorocaba | Sorocaba | Grátis | alta | [sesi](https://www.sesisp.org.br/evento/97b4aa2d-e71b-49f3-9423-069f024ac721/orquestra-filarmonica-jazz-sesi-senai-sorocaba-e-coral-vozes-que-cuidam) |
+| 2026-12-08 | 19:30 | Superliga B Feminina de Vôlei: Renasce Sorocaba x Napoli Caçador | Ginásio SESI Sorocaba | Sorocaba |  | alta | [sesi](https://www.sesisp.org.br/evento/a1bb5a79-1dea-4118-82f6-f8c18b0fdf0a/superliga-b-feminina) |
 | 2026-12-09 | 23:59 | Tradições Caiçaras - Paraty (RJ) | Sesc Sorocaba | Sorocaba | Grátis | alta | [sesc](https://www.sescsp.org.br/programacao/tradicoes-caicaras-nos-arredores-de-paraty-3) |
 | 2026-12-10 | 20:00 | O Veneno do Teatro | Teatro do SESI Sorocaba | Sorocaba | Grátis | alta | [sesi](https://www.sesisp.org.br/evento/3792b0d7-41e2-45ae-bf67-8d33459b6812/o-veneno-do-teatro) |
 | 2026-12-19 | 19:00 | Parada das Luzes: O Presente Invisível | Ginásio Sesi Sorocaba | Sorocaba | Grátis | alta | [sesi](https://www.sesisp.org.br/evento/e130db67-4d19-4522-a628-62027e827ec9/parada-das-luzes) |

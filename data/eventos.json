@@ -9060,6 +9060,26 @@
     "id": "19117dbd79bf"
   },
   {
+    "titulo": "Superliga B Feminina de Vôlei: Renasce Sorocaba x Napoli Caçador",
+    "fonte": "sesi",
+    "link_fonte": "https://www.sesisp.org.br/evento/a1bb5a79-1dea-4118-82f6-f8c18b0fdf0a/superliga-b-feminina",
+    "data_inicio": "2026-12-08",
+    "data_fim": null,
+    "horario": "19:30",
+    "local": "Ginásio SESI Sorocaba",
+    "endereco": "Rua: Duque de Caxias, 494 - Mangal",
+    "cidade": "Sorocaba",
+    "preco": null,
+    "gratuito": null,
+    "categoria": "esporte",
+    "descricao": "Partida de vôlei feminino entre as equipes Renasce Sorocaba e Napoli Caçador pelo campeonato nacional.",
+    "cancelado": false,
+    "confianca": "alta",
+    "status": "pendente_revisao",
+    "coletado_em": "2026-12-05T17:56:26+00:00",
+    "id": "0395e59cf269"
+  },
+  {
     "titulo": "Tradições Caiçaras - Paraty (RJ)",
     "fonte": "sesc",
     "link_fonte": "https://www.sescsp.org.br/programacao/tradicoes-caicaras-nos-arredores-de-paraty-3",
