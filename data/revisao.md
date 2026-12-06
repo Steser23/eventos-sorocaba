@@ -1,6 +1,6 @@
 # Eventos para revisar
 
-Atualizado em 2026-12-05. 79 eventos futuros aguardando revisão.
+Atualizado em 2026-12-06. 67 eventos futuros aguardando revisão.
 Confiança **baixa** = data ou local incertos: confira na fonte antes de aprovar.
 
 | Data | Horário | Evento | Local | Cidade | Preço | Confiança | Fonte |
@@ -51,18 +51,6 @@ Confiança **baixa** = data ou local incertos: confira na fonte antes de aprovar
 | 2026-12-03 | 19:00 | Natal Luz na Praça | Praça do Jardim Magnólia | Sorocaba | Grátis | baixa | [band](https://www.band.com.br/entretenimento/agenda-cultural-sorocaba-312) |
 | 2026-12-03 | 12:00 | O Pequeno Príncipe 80 Anos - Experiência Imersiva | Iguatemi Esplanada, Ala Sul, piso terraço, Espaço de Eventos | Votorantim | R$ 40 (inteira) e R$ 20 (meia) de terça a sexta; R$ 50 (inteira) e R$ 25 (meia) aos fins de semana e feriados | baixa | [band](https://www.band.com.br/entretenimento/agenda-cultural-sorocaba-312) |
 | 2026-12-03 | 19:00 | Trem Iluminado de Sorocaba | Estação Paula Souza | Sorocaba | R$ 35 | baixa | [band](https://www.band.com.br/entretenimento/agenda-cultural-sorocaba-312) |
-| 2026-12-04 | 15:00 | Escute as Feras | Teatro do Sesi Itapetininga | Itapetininga | Grátis | alta | [band](https://www.band.com.br/entretenimento/agenda-cultural-sorocaba-312) |
-| 2026-12-04 | 18:00 | Natal Iluminado 2026 | Praça Coronel Fernando Prestes e Paço Municipal | Sorocaba | Grátis | alta | [band](https://www.band.com.br/entretenimento/agenda-cultural-sorocaba-312) |
-| 2026-12-05 | 20:00 | Bruno Costoli - Não Importa | Black House Clube de Comédia | Sorocaba | A partir de R$ 30 | alta | [band](https://www.band.com.br/entretenimento/agenda-cultural-sorocaba-312) |
-| 2026-12-05 | 16:00 | Em busca do Nariz Dourado | Sesc Sorocaba | Sorocaba | Grátis | alta | [band](https://www.band.com.br/entretenimento/agenda-cultural-sorocaba-312) |
-| 2026-12-05 | 21:00 | Exxqueminha do Felipe Amorim | Uzna | Sorocaba | a partir de R$ 90 | alta | [band](https://www.band.com.br/entretenimento/agenda-cultural-sorocaba-312) |
-| 2026-12-05 | 10:00 | Feira de Alimentos Agroecológicos e Artesanatos | Sesc Sorocaba | Sorocaba | Grátis | alta | [band](https://www.band.com.br/entretenimento/agenda-cultural-sorocaba-312) |
-| 2026-12-05 | 20:00 | Hybris | Teatro do SESI Sorocaba | Sorocaba | Grátis | alta | [sesi](https://www.sesisp.org.br/evento/fbd06fd8-a25c-4688-8c59-35849ec06630/hybris) |
-| 2026-12-05 | 22:00 | Menino do RH em Acumulando Funções | Black House Clube de Comédia | Sorocaba | A partir de R$ 30 | alta | [band](https://www.band.com.br/entretenimento/agenda-cultural-sorocaba-312) |
-| 2026-12-05 | 19:00 | Mostra da Incubadora de Estudos Performativos | Sesc Sorocaba | Sorocaba | Grátis | alta | [band](https://www.band.com.br/entretenimento/agenda-cultural-sorocaba-312) |
-| 2026-12-05 | 20:00 | Plebe Rude – 40 anos de O Concreto Já Rachou | Caminhão Palco Sesi-SP, no Espaço Alternativo | Itapetininga | Grátis | alta | [band](https://www.band.com.br/entretenimento/agenda-cultural-sorocaba-312) |
-| 2026-12-05 | 16:00 | SONHO DOURADO: A rádio que encanta você | Teatro do SESI Sorocaba | Sorocaba | Grátis | alta | [sesi](https://www.sesisp.org.br/evento/36f2bdb5-a2db-4624-b2f7-dfc38ffaf082/sonho-dourado-a-radio-que-encanta-voce) |
-| 2026-12-05 | 10:30 | Vinho no Trem de Sorocaba | Estação Paula Souza | Sorocaba | R$ 180 por pessoa | alta | [band](https://www.band.com.br/entretenimento/agenda-cultural-sorocaba-312) |
 | 2026-12-06 | 09:00 | 3º Encontro de Colecionadores de Miniaturas | Unicenter/Unimall | Itu | 1 kg de alimento não perecível | alta | [band](https://www.band.com.br/entretenimento/agenda-cultural-sorocaba-312) |
 | 2026-12-06 | 20:00 | Cinderela | Teatro Temec | Itu | R$ 40 | alta | [band](https://www.band.com.br/entretenimento/agenda-cultural-sorocaba-312) |
 | 2026-12-06 | 10:30 | Encontro de Bandeiras de Folias de Reis | Espaço Fábrica São Luiz | Itu | Grátis | alta | [band](https://www.band.com.br/entretenimento/agenda-cultural-sorocaba-312) |
