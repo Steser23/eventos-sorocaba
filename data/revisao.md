@@ -1,6 +1,6 @@
 # Eventos para revisar
 
-Atualizado em 2026-12-06. 67 eventos futuros aguardando revisão.
+Atualizado em 2026-12-07. 51 eventos futuros aguardando revisão.
 Confiança **baixa** = data ou local incertos: confira na fonte antes de aprovar.
 
 | Data | Horário | Evento | Local | Cidade | Preço | Confiança | Fonte |
@@ -41,7 +41,6 @@ Confiança **baixa** = data ou local incertos: confira na fonte antes de aprovar
 | 2026-10-02 | 18:30 | Sinfonia — Com Pierre Souza Fonseca, artista visual | Sesc Sorocaba | Sorocaba | Grátis | alta | [sesc](https://www.sescsp.org.br/programacao/sinfonia-2) |
 | 2026-10-10 | 21:30 | Sinfonia — Com Pierre Souza Fonseca, artista visual | Sesc Sorocaba | Sorocaba | Grátis | alta | [sesc](https://www.sescsp.org.br/programacao/sinfonia-2) |
 | 2026-10-11 | 11:45 | Esporte adulto - Beach Tênis — Com educadores de atividades físico-esportivas | Sesc Sorocaba | Sorocaba | Grátis | alta | [sesc](https://www.sescsp.org.br/programacao/esporte-adulto-beach-tenis) |
-| 2026-11-19 | 10:00 | Criações e Reproduções – Impressões em Giz Pastel | Pátio Cianê Shopping, Bloco B | Sorocaba | Grátis | baixa | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-19-11) |
 | 2026-11-19 | 10:00 | João de Camargo, um Líder para Libertação | Pátio Cianê Shopping, Bloco B | Sorocaba | Grátis | baixa | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-19-11) |
 | 2026-11-19 | 10:00 | Mostra de Renda Renascença | Pátio Cianê Shopping, Bloco B, Piso 1 | Sorocaba | Grátis | alta | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-19-11) |
 | 2026-11-19 | 19:00 | Natal Luz na Praça | Praça do Jardim Magnólia | Sorocaba | Grátis | baixa | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-19-11) |
@@ -51,21 +50,6 @@ Confiança **baixa** = data ou local incertos: confira na fonte antes de aprovar
 | 2026-12-03 | 19:00 | Natal Luz na Praça | Praça do Jardim Magnólia | Sorocaba | Grátis | baixa | [band](https://www.band.com.br/entretenimento/agenda-cultural-sorocaba-312) |
 | 2026-12-03 | 12:00 | O Pequeno Príncipe 80 Anos - Experiência Imersiva | Iguatemi Esplanada, Ala Sul, piso terraço, Espaço de Eventos | Votorantim | R$ 40 (inteira) e R$ 20 (meia) de terça a sexta; R$ 50 (inteira) e R$ 25 (meia) aos fins de semana e feriados | baixa | [band](https://www.band.com.br/entretenimento/agenda-cultural-sorocaba-312) |
 | 2026-12-03 | 19:00 | Trem Iluminado de Sorocaba | Estação Paula Souza | Sorocaba | R$ 35 | baixa | [band](https://www.band.com.br/entretenimento/agenda-cultural-sorocaba-312) |
-| 2026-12-06 | 09:00 | 3º Encontro de Colecionadores de Miniaturas | Unicenter/Unimall | Itu | 1 kg de alimento não perecível | alta | [band](https://www.band.com.br/entretenimento/agenda-cultural-sorocaba-312) |
-| 2026-12-06 | 20:00 | Cinderela | Teatro Temec | Itu | R$ 40 | alta | [band](https://www.band.com.br/entretenimento/agenda-cultural-sorocaba-312) |
-| 2026-12-06 | 10:30 | Encontro de Bandeiras de Folias de Reis | Espaço Fábrica São Luiz | Itu | Grátis | alta | [band](https://www.band.com.br/entretenimento/agenda-cultural-sorocaba-312) |
-| 2026-12-06 | 13:00 | III Feira de Jovens Empreendedores | Sesc Sorocaba | Sorocaba | Grátis | alta | [band](https://www.band.com.br/entretenimento/agenda-cultural-sorocaba-312) |
-| 2026-12-06 | 18:30 | Inscrições para a III Feira de jovens empreendedores | Sesc Sorocaba | Sorocaba | Grátis | alta | [sesc](https://www.sescsp.org.br/programacao/palco-aberto-com-feira-de-empreendedores-jovens) |
-| 2026-12-06 | 18:30 | Inscrições para o Palco Aberto de dezembro | Sesc Sorocaba | Sorocaba | Grátis | alta | [sesc](https://www.sescsp.org.br/programacao/inscricoes-para-o-palco-aberto-de-maio) |
-| 2026-12-06 | 19:00 | Janelas Encantadas – O Natal das Janelas | Praça Dom Pedro I | Itu | Grátis | alta | [band](https://www.band.com.br/entretenimento/agenda-cultural-sorocaba-312) |
-| 2026-12-06 | 16:00 | Palco Aberto Jovem | Sesc Sorocaba | Sorocaba | Grátis | alta | [band](https://www.band.com.br/entretenimento/agenda-cultural-sorocaba-312) |
-| 2026-12-06 | 18:00 | Paula Lima – Soul Lee | Centro de Qualidade de Vida | Itapetininga | Grátis | alta | [band](https://www.band.com.br/entretenimento/agenda-cultural-sorocaba-312) |
-| 2026-12-06 | 11:00 | Quarteto Yandê | Sesc Sorocaba | Sorocaba | Grátis | alta | [band](https://www.band.com.br/entretenimento/agenda-cultural-sorocaba-312) |
-| 2026-12-06 | 19:00 | Rogério Morgado | Black House Clube de Comédia | Sorocaba | A partir de R$ 40 | alta | [band](https://www.band.com.br/entretenimento/agenda-cultural-sorocaba-312) |
-| 2026-12-06 | 21:00 | Seleção Black - Valdeci Proença, João Valio e comediante surpresa | Black House Clube de Comédia | Sorocaba | A partir de R$ 21 | alta | [band](https://www.band.com.br/entretenimento/agenda-cultural-sorocaba-312) |
-| 2026-12-06 | 16:00 | Sessão de cinema – Nina: A heroína dos sete mares | Sesc Sorocaba | Sorocaba | Grátis | alta | [band](https://www.band.com.br/entretenimento/agenda-cultural-sorocaba-312) |
-| 2026-12-06 | 17:00 | Show Infantil - Ókulos Pókulos | Black House Clube de Comédia | Sorocaba | A partir de R$ 21 | alta | [band](https://www.band.com.br/entretenimento/agenda-cultural-sorocaba-312) |
-| 2026-12-06 | 19:00 | Vendedor de Sonhos: Uma Viagem à Infância | Teatro do SESI Sorocaba | Sorocaba | Grátis | alta | [sesi](https://www.sesisp.org.br/evento/0a6d47b4-8c33-40fb-b1b3-defec6a13287/vendedor-de-sonhos-uma-viagem-a-infancia) |
 | 2026-12-08 | 19:30 | Orquestra Filarmônica Jazz SESI SENAI Sorocaba e Coral Vozes que Cuidam - Uma Noite de Natal | Teatro do SESI Sorocaba | Sorocaba | Grátis | alta | [sesi](https://www.sesisp.org.br/evento/97b4aa2d-e71b-49f3-9423-069f024ac721/orquestra-filarmonica-jazz-sesi-senai-sorocaba-e-coral-vozes-que-cuidam) |
 | 2026-12-08 | 19:30 | Superliga B Feminina de Vôlei: Renasce Sorocaba x Napoli Caçador | Ginásio SESI Sorocaba | Sorocaba |  | alta | [sesi](https://www.sesisp.org.br/evento/a1bb5a79-1dea-4118-82f6-f8c18b0fdf0a/superliga-b-feminina) |
 | 2026-12-09 | 23:59 | Tradições Caiçaras - Paraty (RJ) | Sesc Sorocaba | Sorocaba | Grátis | alta | [sesc](https://www.sescsp.org.br/programacao/tradicoes-caicaras-nos-arredores-de-paraty-3) |
