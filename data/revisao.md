@@ -1,6 +1,6 @@
 # Eventos para revisar
 
-Atualizado em 2026-12-08. 51 eventos futuros aguardando revisão.
+Atualizado em 2026-12-10. 49 eventos futuros aguardando revisão.
 Confiança **baixa** = data ou local incertos: confira na fonte antes de aprovar.
 
 | Data | Horário | Evento | Local | Cidade | Preço | Confiança | Fonte |
@@ -50,8 +50,6 @@ Confiança **baixa** = data ou local incertos: confira na fonte antes de aprovar
 | 2026-12-03 | 19:00 | Natal Luz na Praça | Praça do Jardim Magnólia | Sorocaba | Grátis | baixa | [band](https://www.band.com.br/entretenimento/agenda-cultural-sorocaba-312) |
 | 2026-12-03 | 12:00 | O Pequeno Príncipe 80 Anos - Experiência Imersiva | Iguatemi Esplanada, Ala Sul, piso terraço, Espaço de Eventos | Votorantim | R$ 40 (inteira) e R$ 20 (meia) de terça a sexta; R$ 50 (inteira) e R$ 25 (meia) aos fins de semana e feriados | baixa | [band](https://www.band.com.br/entretenimento/agenda-cultural-sorocaba-312) |
 | 2026-12-03 | 19:00 | Trem Iluminado de Sorocaba | Estação Paula Souza | Sorocaba | R$ 35 | baixa | [band](https://www.band.com.br/entretenimento/agenda-cultural-sorocaba-312) |
-| 2026-12-08 | 19:30 | Orquestra Filarmônica Jazz SESI SENAI Sorocaba e Coral Vozes que Cuidam - Uma Noite de Natal | Teatro do SESI Sorocaba | Sorocaba | Grátis | alta | [sesi](https://www.sesisp.org.br/evento/97b4aa2d-e71b-49f3-9423-069f024ac721/orquestra-filarmonica-jazz-sesi-senai-sorocaba-e-coral-vozes-que-cuidam) |
-| 2026-12-08 | 19:30 | Superliga B Feminina de Vôlei: Renasce Sorocaba x Napoli Caçador | Ginásio SESI Sorocaba | Sorocaba |  | alta | [sesi](https://www.sesisp.org.br/evento/a1bb5a79-1dea-4118-82f6-f8c18b0fdf0a/superliga-b-feminina) |
 | 2026-12-09 | 23:59 | Tradições Caiçaras - Paraty (RJ) | Sesc Sorocaba | Sorocaba | Grátis | alta | [sesc](https://www.sescsp.org.br/programacao/tradicoes-caicaras-nos-arredores-de-paraty-3) |
 | 2026-12-10 | 20:00 | O Veneno do Teatro | Teatro do SESI Sorocaba | Sorocaba | Grátis | alta | [sesi](https://www.sesisp.org.br/evento/3792b0d7-41e2-45ae-bf67-8d33459b6812/o-veneno-do-teatro) |
 | 2026-12-19 | 19:00 | Parada das Luzes: O Presente Invisível | Ginásio Sesi Sorocaba | Sorocaba | Grátis | alta | [sesi](https://www.sesisp.org.br/evento/e130db67-4d19-4522-a628-62027e827ec9/parada-das-luzes) |
