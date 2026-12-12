@@ -1,6 +1,6 @@
 # Eventos para revisar
 
-Atualizado em 2026-12-11. 83 eventos futuros aguardando revisão.
+Atualizado em 2026-12-12. 78 eventos futuros aguardando revisão.
 Confiança **baixa** = data ou local incertos: confira na fonte antes de aprovar.
 
 | Data | Horário | Evento | Local | Cidade | Preço | Confiança | Fonte |
@@ -59,13 +59,8 @@ Confiança **baixa** = data ou local incertos: confira na fonte antes de aprovar
 | 2026-12-11 | 16:00 | Feira Natalina de Empreendedores de Salto | Pavilhão das Artes | Salto | Grátis | alta | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-1012) |
 | 2026-12-11 | 09:00 | Feira da Lua – Edição Especial de Natal | Praça Duque de Caxias | Itapetininga | Grátis | alta | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-1012) |
 | 2026-12-11 | 18:00 | Festival de Burger e Churros | Praça Washington Luís e Praça Lecy de Campos | Itu | Grátis | alta | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-1012) |
-| 2026-12-11 | 22:00 | Helio de la Peña no Black House Clube de Comédia | Black House | Sorocaba | A partir de R$ 40 | alta | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-1012) |
-| 2026-12-11 | 15:00 | Jardim Secreto – Descobrindo a Primavera de Vivaldi | CEU das Artes Professor Flávio Vespasiano Di Giorgi | Sorocaba | Grátis | alta | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-1012) |
 | 2026-12-11 | 19:00 | Natal Encantado de Itapetininga | Praça Peixoto Gomide | Itapetininga | Grátis | alta | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-1012) |
 | 2026-12-11 | 19:00 | Natal Luz na Praça | Praça do Jardim Magnólia | Sorocaba | Grátis | alta | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-1012) |
-| 2026-12-11 | 14:30 | Oficina de Enfeite de Natal | Biblioteca Municipal Jorge Guilherme Senger | Sorocaba | Grátis | alta | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-1012) |
-| 2026-12-11 | 20:00 | Pastor Machado no Black House Clube de Comédia | Black House | Sorocaba | A partir de R$ 40 | alta | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-1012) |
-| 2026-12-11 | 15:00 | Pintura em Pedras – Natal em Cores | Teatro do Sesi Itapetininga | Itapetininga | Grátis | alta | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-1012) |
 | 2026-12-11 | 19:00 | Trem Iluminado de Sorocaba | Estação Paula Souza | Sorocaba | R$ 35 | alta | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-1012) |
 | 2026-12-12 | 12:00 | 1º Festival Nordestino de Sorocaba | Praça da Amizade | Sorocaba | Grátis | alta | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-1012) |
 | 2026-12-12 | 22:00 | Alisson Castro no Black House Clube de Comédia | Black House | Sorocaba | A partir de R$ 31 | alta | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-1012) |
