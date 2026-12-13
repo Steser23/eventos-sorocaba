@@ -1,6 +1,6 @@
 # Eventos para revisar
 
-Atualizado em 2026-12-12. 78 eventos futuros aguardando revisão.
+Atualizado em 2026-12-13. 68 eventos futuros aguardando revisão.
 Confiança **baixa** = data ou local incertos: confira na fonte antes de aprovar.
 
 | Data | Horário | Evento | Local | Cidade | Preço | Confiança | Fonte |
@@ -55,23 +55,13 @@ Confiança **baixa** = data ou local incertos: confira na fonte antes de aprovar
 | 2026-12-10 | 20:00 | O Veneno do Teatro | Teatro do SESI Sorocaba | Sorocaba | Grátis | alta | [sesi](https://www.sesisp.org.br/evento/3792b0d7-41e2-45ae-bf67-8d33459b6812/o-veneno-do-teatro) |
 | 2026-12-11 | 11:00 | 21ª Exposição de Presépios de Itu | Espaço Fábrica São Luiz | Itu | Grátis | alta | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-1012) |
 | 2026-12-11 | 19:00 | Cidade Encantada | Praça de Eventos e Praça Coronel Almeida | Araçoiaba da Serra | Grátis | alta | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-1012) |
-| 2026-12-11 | 19:00 | Concertos na Catedral Metropolitana | Catedral Metropolitana de Nossa Senhora da Ponte | Sorocaba | Grátis | alta | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-1012) |
-| 2026-12-11 | 16:00 | Feira Natalina de Empreendedores de Salto | Pavilhão das Artes | Salto | Grátis | alta | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-1012) |
 | 2026-12-11 | 09:00 | Feira da Lua – Edição Especial de Natal | Praça Duque de Caxias | Itapetininga | Grátis | alta | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-1012) |
 | 2026-12-11 | 18:00 | Festival de Burger e Churros | Praça Washington Luís e Praça Lecy de Campos | Itu | Grátis | alta | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-1012) |
 | 2026-12-11 | 19:00 | Natal Encantado de Itapetininga | Praça Peixoto Gomide | Itapetininga | Grátis | alta | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-1012) |
 | 2026-12-11 | 19:00 | Natal Luz na Praça | Praça do Jardim Magnólia | Sorocaba | Grátis | alta | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-1012) |
 | 2026-12-11 | 19:00 | Trem Iluminado de Sorocaba | Estação Paula Souza | Sorocaba | R$ 35 | alta | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-1012) |
 | 2026-12-12 | 12:00 | 1º Festival Nordestino de Sorocaba | Praça da Amizade | Sorocaba | Grátis | alta | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-1012) |
-| 2026-12-12 | 22:00 | Alisson Castro no Black House Clube de Comédia | Black House | Sorocaba | A partir de R$ 31 | alta | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-1012) |
-| 2026-12-12 | 14:00 | Carimbos Natalinos – Formas e Impressões | Teatro do Sesi Itapetininga | Itapetininga | Grátis | alta | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-1012) |
-| 2026-12-12 | 13:00 | Chegada do Papai Noel em Itu | CAT Sesi Itu | Itu | Grátis | alta | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-1012) |
-| 2026-12-12 | 16:00 | Dentro, fora e cruza | Sesc Sorocaba | Sorocaba | Grátis | alta | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-1012) |
-| 2026-12-12 | 20:00 | Eles fingem que sabem | Sesc Sorocaba | Sorocaba | R$ 50 (inteira) | alta | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-1012) |
 | 2026-12-12 | 10:00 | FLAUS – Feira do Livro e Autores Sorocabanos | Sesc Sorocaba | Sorocaba | Grátis | alta | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-1012) |
-| 2026-12-12 | 15:30 | Foró do Clariô – Noites de São João | Bosque da Fama | Votorantim | Grátis | alta | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-1012) |
-| 2026-12-12 | 15:00 | Lá Vem Moda – A Maior Resenha do Brasil | Arena Lucky Friends | Sorocaba | a partir de R$ 40 | alta | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-1012) |
-| 2026-12-12 | 20:00 | Umbanda Comedy Show no Black House Clube de Comédia | Black House | Sorocaba | A partir de R$ 21 | alta | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-1012) |
 | 2026-12-13 | 11:00 | 38ª Feira Beco do Inferno | Praça Frei Baraúna | Sorocaba | Grátis | alta | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-1012) |
 | 2026-12-13 | 19:00 | A Noite do Boto | Teatro Escola Mario Persico | Sorocaba | R$ 25 | alta | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-1012) |
 | 2026-12-13 | 10:00 | Feira de Troca de Livros | Teatro do Sesi Sorocaba | Sorocaba | Grátis | alta | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-1012) |
