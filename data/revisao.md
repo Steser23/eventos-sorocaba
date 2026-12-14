@@ -1,6 +1,6 @@
 # Eventos para revisar
 
-Atualizado em 2026-12-13. 68 eventos futuros aguardando revisão.
+Atualizado em 2026-12-14. 51 eventos futuros aguardando revisão.
 Confiança **baixa** = data ou local incertos: confira na fonte antes de aprovar.
 
 | Data | Horário | Evento | Local | Cidade | Preço | Confiança | Fonte |
@@ -41,8 +41,6 @@ Confiança **baixa** = data ou local incertos: confira na fonte antes de aprovar
 | 2026-10-02 | 18:30 | Sinfonia — Com Pierre Souza Fonseca, artista visual | Sesc Sorocaba | Sorocaba | Grátis | alta | [sesc](https://www.sescsp.org.br/programacao/sinfonia-2) |
 | 2026-10-10 | 21:30 | Sinfonia — Com Pierre Souza Fonseca, artista visual | Sesc Sorocaba | Sorocaba | Grátis | alta | [sesc](https://www.sescsp.org.br/programacao/sinfonia-2) |
 | 2026-10-11 | 11:45 | Esporte adulto - Beach Tênis — Com educadores de atividades físico-esportivas | Sesc Sorocaba | Sorocaba | Grátis | alta | [sesc](https://www.sescsp.org.br/programacao/esporte-adulto-beach-tenis) |
-| 2026-11-19 | 10:00 | João de Camargo, um Líder para Libertação | Pátio Cianê Shopping, Bloco B | Sorocaba | Grátis | baixa | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-19-11) |
-| 2026-11-19 | 10:00 | Mostra de Renda Renascença | Pátio Cianê Shopping, Bloco B, Piso 1 | Sorocaba | Grátis | alta | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-19-11) |
 | 2026-11-19 | 19:00 | Natal Luz na Praça | Praça do Jardim Magnólia | Sorocaba | Grátis | baixa | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-19-11) |
 | 2026-11-19 | 12:00 | O Pequeno Príncipe – 80 Anos | Iguatemi Esplanada, Ala Sul | Votorantim | R$ 20 a R$ 50 | baixa | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-19-11) |
 | 2026-11-26 | 19:00 | Natal Luz na Praça | Praça do Jardim Magnólia | Sorocaba | Grátis | baixa | [band](https://www.band.com.br/entretenimento/shows-de-natanzinho-lima-e-rey-vaqueiro-agitam-fim-de-semana-em-sorocaba) |
@@ -50,26 +48,11 @@ Confiança **baixa** = data ou local incertos: confira na fonte antes de aprovar
 | 2026-12-03 | 19:00 | Natal Luz na Praça | Praça do Jardim Magnólia | Sorocaba | Grátis | baixa | [band](https://www.band.com.br/entretenimento/agenda-cultural-sorocaba-312) |
 | 2026-12-03 | 12:00 | O Pequeno Príncipe 80 Anos - Experiência Imersiva | Iguatemi Esplanada, Ala Sul, piso terraço, Espaço de Eventos | Votorantim | R$ 40 (inteira) e R$ 20 (meia) de terça a sexta; R$ 50 (inteira) e R$ 25 (meia) aos fins de semana e feriados | baixa | [band](https://www.band.com.br/entretenimento/agenda-cultural-sorocaba-312) |
 | 2026-12-03 | 19:00 | Trem Iluminado de Sorocaba | Estação Paula Souza | Sorocaba | R$ 35 | baixa | [band](https://www.band.com.br/entretenimento/agenda-cultural-sorocaba-312) |
-| 2026-12-09 | 23:59 | Tradições Caiçaras - Paraty (RJ) | Sesc Sorocaba | Sorocaba | Grátis | alta | [sesc](https://www.sescsp.org.br/programacao/tradicoes-caicaras-nos-arredores-de-paraty-3) |
 | 2026-12-10 | 12:00 | O Pequeno Príncipe – 80 Anos | Iguatemi Esplanada | Votorantim | De R$ 20 a R$ 50 | baixa | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-1012) |
-| 2026-12-10 | 20:00 | O Veneno do Teatro | Teatro do SESI Sorocaba | Sorocaba | Grátis | alta | [sesi](https://www.sesisp.org.br/evento/3792b0d7-41e2-45ae-bf67-8d33459b6812/o-veneno-do-teatro) |
 | 2026-12-11 | 11:00 | 21ª Exposição de Presépios de Itu | Espaço Fábrica São Luiz | Itu | Grátis | alta | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-1012) |
-| 2026-12-11 | 19:00 | Cidade Encantada | Praça de Eventos e Praça Coronel Almeida | Araçoiaba da Serra | Grátis | alta | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-1012) |
-| 2026-12-11 | 09:00 | Feira da Lua – Edição Especial de Natal | Praça Duque de Caxias | Itapetininga | Grátis | alta | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-1012) |
-| 2026-12-11 | 18:00 | Festival de Burger e Churros | Praça Washington Luís e Praça Lecy de Campos | Itu | Grátis | alta | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-1012) |
-| 2026-12-11 | 19:00 | Natal Encantado de Itapetininga | Praça Peixoto Gomide | Itapetininga | Grátis | alta | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-1012) |
 | 2026-12-11 | 19:00 | Natal Luz na Praça | Praça do Jardim Magnólia | Sorocaba | Grátis | alta | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-1012) |
 | 2026-12-11 | 19:00 | Trem Iluminado de Sorocaba | Estação Paula Souza | Sorocaba | R$ 35 | alta | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-1012) |
-| 2026-12-12 | 12:00 | 1º Festival Nordestino de Sorocaba | Praça da Amizade | Sorocaba | Grátis | alta | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-1012) |
-| 2026-12-12 | 10:00 | FLAUS – Feira do Livro e Autores Sorocabanos | Sesc Sorocaba | Sorocaba | Grátis | alta | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-1012) |
-| 2026-12-13 | 11:00 | 38ª Feira Beco do Inferno | Praça Frei Baraúna | Sorocaba | Grátis | alta | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-1012) |
-| 2026-12-13 | 19:00 | A Noite do Boto | Teatro Escola Mario Persico | Sorocaba | R$ 25 | alta | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-1012) |
-| 2026-12-13 | 10:00 | Feira de Troca de Livros | Teatro do Sesi Sorocaba | Sorocaba | Grátis | alta | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-1012) |
-| 2026-12-13 | 16:00 | Jam infantil | Sesc Sorocaba | Sorocaba | R$ 40 (inteira) | alta | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-1012) |
-| 2026-12-13 | 10:30 | Lançamento: livro bordado Janice Vieira e Oficina de Bordado Livre | Sesc Sorocaba | Sorocaba | Grátis | alta | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-1012) |
-| 2026-12-13 | 14:00 | Oficina de Bordado em Papel Kraft – Especial de Natal | Teatro do Sesi Itapetininga | Itapetininga | Grátis | alta | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-1012) |
-| 2026-12-13 | 17:00 | Samba de Agbara | Sesc Sorocaba | Sorocaba | Grátis | alta | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-1012) |
-| 2026-12-13 | 16:00 | Somos Todos Chico Rei | Espaço Alternativo do Sesi Itapetininga | Itapetininga | Grátis | alta | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-1012) |
+| 2026-12-17 | 19:00 | Superliga B Feminina: Renasce Sorocaba x BNB Rede Cuca | Ginásio SESI Sorocaba | Sorocaba | Grátis | alta | [sesi](https://www.sesisp.org.br/evento/1dea52fe-ed62-437e-8a43-d83af43ce256/superliga-b-feminina) |
 | 2026-12-19 | 17:00 | Especial de Natal CircoShow | Concha Acústica do Parque Municipal | Porto Feliz | Grátis | alta | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-1012) |
 | 2026-12-19 | 19:00 | Parada das Luzes: O Presente Invisível | Ginásio Sesi Sorocaba | Sorocaba | Grátis | alta | [sesi](https://www.sesisp.org.br/evento/e130db67-4d19-4522-a628-62027e827ec9/parada-das-luzes) |
 | 2026-12-31 | 18:10 | Brasil: Fauna e Biomas | SESI Sorocaba | Sorocaba | Grátis | alta | [sesi](https://www.sesisp.org.br/evento/44a45810-219e-445c-a666-b584bafeaa0e/brasil-fauna-e-biomas) |
