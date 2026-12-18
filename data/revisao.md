@@ -1,6 +1,6 @@
 # Eventos para revisar
 
-Atualizado em 2026-12-17. 82 eventos futuros aguardando revisão.
+Atualizado em 2026-12-18. 80 eventos futuros aguardando revisão.
 Confiança **baixa** = data ou local incertos: confira na fonte antes de aprovar.
 
 | Data | Horário | Evento | Local | Cidade | Preço | Confiança | Fonte |
@@ -53,13 +53,11 @@ Confiança **baixa** = data ou local incertos: confira na fonte antes de aprovar
 | 2026-12-11 | 19:00 | Natal Luz na Praça | Praça do Jardim Magnólia | Sorocaba | Grátis | alta | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-1012) |
 | 2026-12-11 | 19:00 | Trem Iluminado de Sorocaba | Estação Paula Souza | Sorocaba | R$ 35 | alta | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-1012) |
 | 2026-12-17 | 11:00 | 21ª Exposição de Presépios de Itu | Espaço Fábrica São Luiz | Itu | Grátis | baixa | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-regiao-17-12) |
-| 2026-12-17 | 08:00 | Esculturas sustentáveis | Parque Geológico do Varvito | Itu | Grátis | baixa | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-regiao-17-12) |
 | 2026-12-17 | 09:00 | Feira da Lua – edição especial de Natal | Praça Duque de Caxias | Itapetininga | Grátis | baixa | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-regiao-17-12) |
 | 2026-12-17 | 10:00 | Feira de Artesanato Tatuí, Capital da Música | Praça da Matriz | Tatuí | Grátis | baixa | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-regiao-17-12) |
 | 2026-12-17 | 18:00 | Festival de Burger e Churros em Votorantim | Praça Lecy de Campos | Votorantim | Grátis | baixa | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-regiao-17-12) |
 | 2026-12-17 | 09:00 | Natal na Catedral Metropolitana | Catedral Metropolitana de Nossa Senhora da Ponte | Sorocaba | Grátis | baixa | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-regiao-17-12) |
 | 2026-12-17 | 12:00 | O Pequeno Príncipe – 80 Anos | Iguatemi Esplanada, Ala Sul, piso terraço | Votorantim | De R$ 20 a R$ 50 | baixa | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-regiao-17-12) |
-| 2026-12-17 | 19:00 | Superliga B Feminina: Renasce Sorocaba x BNB Rede Cuca | Ginásio SESI Sorocaba | Sorocaba | Grátis | alta | [sesi](https://www.sesisp.org.br/evento/1dea52fe-ed62-437e-8a43-d83af43ce256/superliga-b-feminina) |
 | 2026-12-17 | 19:00 | Trem Iluminado | Estação Paula Souza | Sorocaba | R$ 35 | baixa | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-regiao-17-12) |
 | 2026-12-18 | 20:00 | A Nova Califórnia | Centro de Difusão, Criação e Produção Cultural da Dupla Companhia | Tatuí | Grátis | alta | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-regiao-17-12) |
 | 2026-12-18 | 14:30 | Cartinha para o Papai Noel | Biblioteca Municipal Jorge Guilherme Senger | Sorocaba | Grátis | alta | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-regiao-17-12) |
