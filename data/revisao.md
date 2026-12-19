@@ -1,6 +1,6 @@
 # Eventos para revisar
 
-Atualizado em 2026-12-18. 80 eventos futuros aguardando revisão.
+Atualizado em 2026-12-19. 74 eventos futuros aguardando revisão.
 Confiança **baixa** = data ou local incertos: confira na fonte antes de aprovar.
 
 | Data | Horário | Evento | Local | Cidade | Preço | Confiança | Fonte |
@@ -56,17 +56,11 @@ Confiança **baixa** = data ou local incertos: confira na fonte antes de aprovar
 | 2026-12-17 | 09:00 | Feira da Lua – edição especial de Natal | Praça Duque de Caxias | Itapetininga | Grátis | baixa | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-regiao-17-12) |
 | 2026-12-17 | 10:00 | Feira de Artesanato Tatuí, Capital da Música | Praça da Matriz | Tatuí | Grátis | baixa | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-regiao-17-12) |
 | 2026-12-17 | 18:00 | Festival de Burger e Churros em Votorantim | Praça Lecy de Campos | Votorantim | Grátis | baixa | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-regiao-17-12) |
-| 2026-12-17 | 09:00 | Natal na Catedral Metropolitana | Catedral Metropolitana de Nossa Senhora da Ponte | Sorocaba | Grátis | baixa | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-regiao-17-12) |
 | 2026-12-17 | 12:00 | O Pequeno Príncipe – 80 Anos | Iguatemi Esplanada, Ala Sul, piso terraço | Votorantim | De R$ 20 a R$ 50 | baixa | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-regiao-17-12) |
 | 2026-12-17 | 19:00 | Trem Iluminado | Estação Paula Souza | Sorocaba | R$ 35 | baixa | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-regiao-17-12) |
-| 2026-12-18 | 20:00 | A Nova Califórnia | Centro de Difusão, Criação e Produção Cultural da Dupla Companhia | Tatuí | Grátis | alta | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-regiao-17-12) |
-| 2026-12-18 | 14:30 | Cartinha para o Papai Noel | Biblioteca Municipal Jorge Guilherme Senger | Sorocaba | Grátis | alta | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-regiao-17-12) |
 | 2026-12-18 | 19:00 | Cidade Encantada | Praça de Eventos e Praça Coronel Almeida | Araçoiaba da Serra | Grátis | alta | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-regiao-17-12) |
-| 2026-12-18 | 20:00 | Gala & Glamour Comedy - DaCota Monteiro | Black House Clube de Comédia | Sorocaba | A partir de R$ 30 | alta | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-regiao-17-12) |
-| 2026-12-18 | 20:00 | Lucas Mamede – Voz, violão e sanfona | Teatro do Sesi Itapetininga | Itapetininga | Grátis | alta | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-regiao-17-12) |
 | 2026-12-18 | 18:30 | Natal Encantado de Itapetininga | Praça Peixoto Gomide | Itapetininga | Grátis | alta | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-regiao-17-12) |
 | 2026-12-18 | 18:00 | Natal Iluminado 2026 | Praça Coronel Fernando Prestes | Sorocaba | Grátis | alta | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-regiao-17-12) |
-| 2026-12-18 | 20:00 | Natal Latino | Sesc Sorocaba | Sorocaba | Grátis | alta | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-regiao-17-12) |
 | 2026-12-18 | 14:00 | Oficina de Bordado em Papel Kraft – Especial de Natal | foyer do Teatro do Sesi Itapetininga | Itapetininga | Grátis | alta | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-regiao-17-12) |
 | 2026-12-18 | 18:00 | Viva o Natal Mairinque 2026 | Adro da Igreja Matriz | Mairinque | Grátis | alta | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-regiao-17-12) |
 | 2026-12-19 | 20:00 | André Santi - Faz Standup e Bebe Vodka | Black House Clube de Comédia | Sorocaba | A partir de R$ 20 | alta | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-regiao-17-12) |
