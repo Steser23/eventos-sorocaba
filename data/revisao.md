@@ -1,6 +1,6 @@
 # Eventos para revisar
 
-Atualizado em 2026-12-19. 74 eventos futuros aguardando revisão.
+Atualizado em 2026-12-20. 62 eventos futuros aguardando revisão.
 Confiança **baixa** = data ou local incertos: confira na fonte antes de aprovar.
 
 | Data | Horário | Evento | Local | Cidade | Preço | Confiança | Fonte |
@@ -61,20 +61,8 @@ Confiança **baixa** = data ou local incertos: confira na fonte antes de aprovar
 | 2026-12-18 | 19:00 | Cidade Encantada | Praça de Eventos e Praça Coronel Almeida | Araçoiaba da Serra | Grátis | alta | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-regiao-17-12) |
 | 2026-12-18 | 18:30 | Natal Encantado de Itapetininga | Praça Peixoto Gomide | Itapetininga | Grátis | alta | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-regiao-17-12) |
 | 2026-12-18 | 18:00 | Natal Iluminado 2026 | Praça Coronel Fernando Prestes | Sorocaba | Grátis | alta | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-regiao-17-12) |
-| 2026-12-18 | 14:00 | Oficina de Bordado em Papel Kraft – Especial de Natal | foyer do Teatro do Sesi Itapetininga | Itapetininga | Grátis | alta | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-regiao-17-12) |
 | 2026-12-18 | 18:00 | Viva o Natal Mairinque 2026 | Adro da Igreja Matriz | Mairinque | Grátis | alta | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-regiao-17-12) |
-| 2026-12-19 | 20:00 | André Santi - Faz Standup e Bebe Vodka | Black House Clube de Comédia | Sorocaba | A partir de R$ 20 | alta | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-regiao-17-12) |
-| 2026-12-19 | 14:00 | Carimbos Natalinos – Formas e Impressões | Teatro do Sesi Itapetininga | Itapetininga | Grátis | alta | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-regiao-17-12) |
-| 2026-12-19 | 20:00 | Cortejo de Natal de Itu | Praça da Independência (Praça do Carmo) | Itu | Grátis | alta | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-regiao-17-12) |
-| 2026-12-19 | 17:00 | Especial de Natal CircoShow | Concha Acústica do Parque Municipal | Porto Feliz | Grátis | alta | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-1012) |
-| 2026-12-19 | 10:00 | Feira de Vinil | Shopping Cidade, piso L3 | Sorocaba | Grátis | alta | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-regiao-17-12) |
-| 2026-12-19 | 18:30 | Luz, Câmera, Ação | Ginásio de Esportes do Recanto da Cascata | São Roque | Grátis | alta | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-regiao-17-12) |
 | 2026-12-19 | 10:00 | Mostra GPT - Sesc Sorocaba | Sesc Sorocaba | Sorocaba | Grátis | alta | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-regiao-17-12) |
-| 2026-12-19 | 16:00 | Palco Livre | Aquário Cultura | Votorantim | Grátis | alta | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-regiao-17-12) |
-| 2026-12-19 | 19:00 | Parada das Luzes – O Presente Invisível | Ginásio do Sesi Sorocaba | Sorocaba | Grátis | alta | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-regiao-17-12) |
-| 2026-12-19 | 19:00 | Parada das Luzes: O Presente Invisível | Ginásio Sesi Sorocaba | Sorocaba | Grátis | alta | [sesi](https://www.sesisp.org.br/evento/e130db67-4d19-4522-a628-62027e827ec9/parada-das-luzes) |
-| 2026-12-19 | 20:00 | Pitty | Recreativo Campestre | Sorocaba | A partir de R$ 110 | alta | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-regiao-17-12) |
-| 2026-12-19 | 22:00 | Vini Santos - Stand-up | Black House Clube de Comédia | Sorocaba | A partir de R$ 21 | alta | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-regiao-17-12) |
 | 2026-12-20 | 20:00 | Cris Paiva - Stand-up | Black House Clube de Comédia | Sorocaba | A partir de R$ 30 | alta | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-regiao-17-12) |
 | 2026-12-20 | 18:00 | Jony Marcondes – Em Essência | CEU das Artes Fotógrafo Victor Hugo da Costa Pires | Tatuí | Grátis | alta | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-regiao-17-12) |
 | 2026-12-20 | 17:00 | O Jovem Roberto | Teatro CinePlay Sorocaba, Sala 05 | Sorocaba | De R$ 80 a R$ 160 | alta | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-regiao-17-12) |
