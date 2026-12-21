@@ -1,6 +1,6 @@
 # Eventos para revisar
 
-Atualizado em 2026-12-20. 62 eventos futuros aguardando revisão.
+Atualizado em 2026-12-21. 44 eventos futuros aguardando revisão.
 Confiança **baixa** = data ou local incertos: confira na fonte antes de aprovar.
 
 | Data | Horário | Evento | Local | Cidade | Preço | Confiança | Fonte |
@@ -41,29 +41,11 @@ Confiança **baixa** = data ou local incertos: confira na fonte antes de aprovar
 | 2026-10-02 | 18:30 | Sinfonia — Com Pierre Souza Fonseca, artista visual | Sesc Sorocaba | Sorocaba | Grátis | alta | [sesc](https://www.sescsp.org.br/programacao/sinfonia-2) |
 | 2026-10-10 | 21:30 | Sinfonia — Com Pierre Souza Fonseca, artista visual | Sesc Sorocaba | Sorocaba | Grátis | alta | [sesc](https://www.sescsp.org.br/programacao/sinfonia-2) |
 | 2026-10-11 | 11:45 | Esporte adulto - Beach Tênis — Com educadores de atividades físico-esportivas | Sesc Sorocaba | Sorocaba | Grátis | alta | [sesc](https://www.sescsp.org.br/programacao/esporte-adulto-beach-tenis) |
-| 2026-11-19 | 19:00 | Natal Luz na Praça | Praça do Jardim Magnólia | Sorocaba | Grátis | baixa | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-19-11) |
 | 2026-11-19 | 12:00 | O Pequeno Príncipe – 80 Anos | Iguatemi Esplanada, Ala Sul | Votorantim | R$ 20 a R$ 50 | baixa | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-19-11) |
-| 2026-11-26 | 19:00 | Natal Luz na Praça | Praça do Jardim Magnólia | Sorocaba | Grátis | baixa | [band](https://www.band.com.br/entretenimento/shows-de-natanzinho-lima-e-rey-vaqueiro-agitam-fim-de-semana-em-sorocaba) |
-| 2026-12-03 | 11:00 | 21ª Exposição de Presépios de Itu | Espaço Fábrica São Luiz | Itu | Grátis | baixa | [band](https://www.band.com.br/entretenimento/agenda-cultural-sorocaba-312) |
-| 2026-12-03 | 19:00 | Natal Luz na Praça | Praça do Jardim Magnólia | Sorocaba | Grátis | baixa | [band](https://www.band.com.br/entretenimento/agenda-cultural-sorocaba-312) |
 | 2026-12-03 | 12:00 | O Pequeno Príncipe 80 Anos - Experiência Imersiva | Iguatemi Esplanada, Ala Sul, piso terraço, Espaço de Eventos | Votorantim | R$ 40 (inteira) e R$ 20 (meia) de terça a sexta; R$ 50 (inteira) e R$ 25 (meia) aos fins de semana e feriados | baixa | [band](https://www.band.com.br/entretenimento/agenda-cultural-sorocaba-312) |
-| 2026-12-03 | 19:00 | Trem Iluminado de Sorocaba | Estação Paula Souza | Sorocaba | R$ 35 | baixa | [band](https://www.band.com.br/entretenimento/agenda-cultural-sorocaba-312) |
 | 2026-12-10 | 12:00 | O Pequeno Príncipe – 80 Anos | Iguatemi Esplanada | Votorantim | De R$ 20 a R$ 50 | baixa | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-1012) |
-| 2026-12-11 | 11:00 | 21ª Exposição de Presépios de Itu | Espaço Fábrica São Luiz | Itu | Grátis | alta | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-1012) |
-| 2026-12-11 | 19:00 | Natal Luz na Praça | Praça do Jardim Magnólia | Sorocaba | Grátis | alta | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-1012) |
-| 2026-12-11 | 19:00 | Trem Iluminado de Sorocaba | Estação Paula Souza | Sorocaba | R$ 35 | alta | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-1012) |
-| 2026-12-17 | 11:00 | 21ª Exposição de Presépios de Itu | Espaço Fábrica São Luiz | Itu | Grátis | baixa | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-regiao-17-12) |
 | 2026-12-17 | 09:00 | Feira da Lua – edição especial de Natal | Praça Duque de Caxias | Itapetininga | Grátis | baixa | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-regiao-17-12) |
 | 2026-12-17 | 10:00 | Feira de Artesanato Tatuí, Capital da Música | Praça da Matriz | Tatuí | Grátis | baixa | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-regiao-17-12) |
-| 2026-12-17 | 18:00 | Festival de Burger e Churros em Votorantim | Praça Lecy de Campos | Votorantim | Grátis | baixa | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-regiao-17-12) |
 | 2026-12-17 | 12:00 | O Pequeno Príncipe – 80 Anos | Iguatemi Esplanada, Ala Sul, piso terraço | Votorantim | De R$ 20 a R$ 50 | baixa | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-regiao-17-12) |
 | 2026-12-17 | 19:00 | Trem Iluminado | Estação Paula Souza | Sorocaba | R$ 35 | baixa | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-regiao-17-12) |
-| 2026-12-18 | 19:00 | Cidade Encantada | Praça de Eventos e Praça Coronel Almeida | Araçoiaba da Serra | Grátis | alta | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-regiao-17-12) |
-| 2026-12-18 | 18:30 | Natal Encantado de Itapetininga | Praça Peixoto Gomide | Itapetininga | Grátis | alta | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-regiao-17-12) |
-| 2026-12-18 | 18:00 | Natal Iluminado 2026 | Praça Coronel Fernando Prestes | Sorocaba | Grátis | alta | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-regiao-17-12) |
-| 2026-12-18 | 18:00 | Viva o Natal Mairinque 2026 | Adro da Igreja Matriz | Mairinque | Grátis | alta | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-regiao-17-12) |
-| 2026-12-19 | 10:00 | Mostra GPT - Sesc Sorocaba | Sesc Sorocaba | Sorocaba | Grátis | alta | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-regiao-17-12) |
-| 2026-12-20 | 20:00 | Cris Paiva - Stand-up | Black House Clube de Comédia | Sorocaba | A partir de R$ 30 | alta | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-regiao-17-12) |
-| 2026-12-20 | 18:00 | Jony Marcondes – Em Essência | CEU das Artes Fotógrafo Victor Hugo da Costa Pires | Tatuí | Grátis | alta | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-regiao-17-12) |
-| 2026-12-20 | 17:00 | O Jovem Roberto | Teatro CinePlay Sorocaba, Sala 05 | Sorocaba | De R$ 80 a R$ 160 | alta | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-regiao-17-12) |
 | 2026-12-31 | 18:10 | Brasil: Fauna e Biomas | SESI Sorocaba | Sorocaba | Grátis | alta | [sesi](https://www.sesisp.org.br/evento/44a45810-219e-445c-a666-b584bafeaa0e/brasil-fauna-e-biomas) |
