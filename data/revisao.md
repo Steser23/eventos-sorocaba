@@ -1,6 +1,6 @@
 # Eventos para revisar
 
-Atualizado em 2026-12-21. 44 eventos futuros aguardando revisão.
+Atualizado em 2026-12-22. 48 eventos futuros aguardando revisão.
 Confiança **baixa** = data ou local incertos: confira na fonte antes de aprovar.
 
 | Data | Horário | Evento | Local | Cidade | Preço | Confiança | Fonte |
@@ -49,3 +49,7 @@ Confiança **baixa** = data ou local incertos: confira na fonte antes de aprovar
 | 2026-12-17 | 12:00 | O Pequeno Príncipe – 80 Anos | Iguatemi Esplanada, Ala Sul, piso terraço | Votorantim | De R$ 20 a R$ 50 | baixa | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-regiao-17-12) |
 | 2026-12-17 | 19:00 | Trem Iluminado | Estação Paula Souza | Sorocaba | R$ 35 | baixa | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-regiao-17-12) |
 | 2026-12-31 | 18:10 | Brasil: Fauna e Biomas | SESI Sorocaba | Sorocaba | Grátis | alta | [sesi](https://www.sesisp.org.br/evento/44a45810-219e-445c-a666-b584bafeaa0e/brasil-fauna-e-biomas) |
+| 2027-01-14 | 15:00 | O Mundo Colorido dos Alimentos | Teatro do SESI Sorocaba | Sorocaba | Grátis | alta | [sesi](https://www.sesisp.org.br/evento/6e093851-69bb-4882-af24-a481fb0b823b/o-mundo-colorido-dos-alimentos) |
+| 2027-01-16 | 10:00 | Oficina de Bonecos para Crianças - "O Mundo Colorido dos Alimentos" | Teatro do SESI Sorocaba | Sorocaba | Grátis | alta | [sesi](https://www.sesisp.org.br/evento/c1256ec6-e7c1-4500-9926-20fe2dfed4b1/oficina-de-bonecos-para-criancas-o-mundo-colorido-dos-alimentos) |
+| 2027-01-21 | 15:00 | É Mesmo Uma Palhaçada | Teatro do SESI Sorocaba | Sorocaba |  | alta | [sesi](https://www.sesisp.org.br/evento/24a03e8b-5aa2-4746-af88-f9a0384ce8f9/e-mesmo-uma-palhacada) |
+| 2027-01-31 | 21:00 | Ciclo Vivo - Modular Dreams | Externo Teatro Sorocaba (SESI Sorocaba) | Sorocaba | Grátis | alta | [sesi](https://www.sesisp.org.br/evento/c23186f6-d8b1-4936-aa43-4d7eaa5c5e76/ciclo-vivo) |
