@@ -1,6 +1,6 @@
 # Eventos para revisar
 
-Atualizado em 2026-12-23. 47 eventos futuros aguardando revisão.
+Atualizado em 2026-12-24. 56 eventos futuros aguardando revisão.
 Confiança **baixa** = data ou local incertos: confira na fonte antes de aprovar.
 
 | Data | Horário | Evento | Local | Cidade | Preço | Confiança | Fonte |
@@ -44,9 +44,18 @@ Confiança **baixa** = data ou local incertos: confira na fonte antes de aprovar
 | 2026-11-19 | 12:00 | O Pequeno Príncipe – 80 Anos | Iguatemi Esplanada, Ala Sul | Votorantim | R$ 20 a R$ 50 | baixa | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-19-11) |
 | 2026-12-03 | 12:00 | O Pequeno Príncipe 80 Anos - Experiência Imersiva | Iguatemi Esplanada, Ala Sul, piso terraço, Espaço de Eventos | Votorantim | R$ 40 (inteira) e R$ 20 (meia) de terça a sexta; R$ 50 (inteira) e R$ 25 (meia) aos fins de semana e feriados | baixa | [band](https://www.band.com.br/entretenimento/agenda-cultural-sorocaba-312) |
 | 2026-12-10 | 12:00 | O Pequeno Príncipe – 80 Anos | Iguatemi Esplanada | Votorantim | De R$ 20 a R$ 50 | baixa | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-1012) |
-| 2026-12-17 | 09:00 | Feira da Lua – edição especial de Natal | Praça Duque de Caxias | Itapetininga | Grátis | baixa | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-regiao-17-12) |
 | 2026-12-17 | 10:00 | Feira de Artesanato Tatuí, Capital da Música | Praça da Matriz | Tatuí | Grátis | baixa | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-regiao-17-12) |
 | 2026-12-17 | 12:00 | O Pequeno Príncipe – 80 Anos | Iguatemi Esplanada, Ala Sul, piso terraço | Votorantim | De R$ 20 a R$ 50 | baixa | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-regiao-17-12) |
+| 2026-12-24 | 10:00 | Croma Trama – Poética de La Materia | Pátio Cianê Shopping | Sorocaba | Grátis | alta | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-24-12) |
+| 2026-12-24 | 20:00 | Missa da Noite de Natal | Catedral Metropolitana de Nossa Senhora da Ponte | Sorocaba | Grátis | alta | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-24-12) |
+| 2026-12-24 | 18:00 | Missas de Natal no Mosteiro de São Bento | Mosteiro de São Bento | Sorocaba | Grátis | alta | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-24-12) |
+| 2026-12-24 | 12:00 | O Pequeno Príncipe – 80 Anos | Iguatemi Esplanada | Votorantim | De R$ 20 a R$ 50 | alta | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-24-12) |
+| 2026-12-24 | 10:00 | Quando a arte toca a alma, o desenho ganha vida | Pátio Cianê Shopping | Sorocaba | Grátis | alta | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-24-12) |
+| 2026-12-24 | 23:00 | Techzera Xmas Edition | Recanto Mustache | Sorocaba | A partir de R$ 80 | alta | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-24-12) |
+| 2026-12-24 | 10:00 | Universos Suspensos | Pátio Cianê Shopping | Sorocaba | Grátis | alta | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-24-12) |
+| 2026-12-24 | 08:00 | Visitação ao Presépio da Catedral Metropolitana | Catedral Metropolitana de Nossa Senhora da Ponte | Sorocaba | Grátis | alta | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-24-12) |
+| 2026-12-25 | 10:00 | Missas de Natal na Catedral Metropolitana | Catedral Metropolitana de Nossa Senhora da Ponte | Sorocaba | Grátis | alta | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-24-12) |
+| 2026-12-25 | 17:00 | Natal Mágico de Itu | Praça da Independência (Praça do Carmo) e Praça Padre Miguel (Praça da Matriz) | Itu | Grátis | alta | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-24-12) |
 | 2026-12-31 | 18:10 | Brasil: Fauna e Biomas | SESI Sorocaba | Sorocaba | Grátis | alta | [sesi](https://www.sesisp.org.br/evento/44a45810-219e-445c-a666-b584bafeaa0e/brasil-fauna-e-biomas) |
 | 2027-01-14 | 15:00 | O Mundo Colorido dos Alimentos | Teatro do SESI Sorocaba | Sorocaba | Grátis | alta | [sesi](https://www.sesisp.org.br/evento/6e093851-69bb-4882-af24-a481fb0b823b/o-mundo-colorido-dos-alimentos) |
 | 2027-01-16 | 10:00 | Oficina de Bonecos para Crianças - "O Mundo Colorido dos Alimentos" | Teatro do SESI Sorocaba | Sorocaba | Grátis | alta | [sesi](https://www.sesisp.org.br/evento/c1256ec6-e7c1-4500-9926-20fe2dfed4b1/oficina-de-bonecos-para-criancas-o-mundo-colorido-dos-alimentos) |
