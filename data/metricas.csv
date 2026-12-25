@@ -242,3 +242,6 @@ data_execucao,fonte,paginas_lidas,paginas_sem_mudanca,caracteres_brutos,caracter
 2026-12-24,sesc,,,,,,,,,,,,HTTPStatusError: Client error '403 Forbidden' for url 'https://www.sescsp.org.br/wp-json/wp/v1/atividades/search?s=sorocaba&ppp=50&page=1' For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
 2026-12-24,band,1,0,12527,8946,3132,2237,1,3073,1790,10,10,
 2026-12-24,sesi,1,0,0,0,0,0,0,0,0,0,0,
+2026-12-25,sesc,,,,,,,,,,,,HTTPStatusError: Client error '403 Forbidden' for url 'https://www.sescsp.org.br/wp-json/wp/v1/atividades/search?s=sorocaba&ppp=50&page=1' For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-12-25,band,0,1,0,0,0,0,0,0,0,0,0,
+2026-12-25,sesi,1,0,0,0,0,0,0,0,0,0,0,
