@@ -1,6 +1,6 @@
 # Eventos para revisar
 
-Atualizado em 2026-12-26. 51 eventos futuros aguardando revisão.
+Atualizado em 2026-12-27. 49 eventos futuros aguardando revisão.
 Confiança **baixa** = data ou local incertos: confira na fonte antes de aprovar.
 
 | Data | Horário | Evento | Local | Cidade | Preço | Confiança | Fonte |
@@ -14,12 +14,10 @@ Confiança **baixa** = data ou local incertos: confira na fonte antes de aprovar
 | 2025-07-10 | 21:00 | Yoga — Com educadores de atividades físico-esportivas | Sesc Sorocaba | Sorocaba | Grátis | alta | [sesc](https://www.sescsp.org.br/programacao/yoga-21) |
 | 2026-04-03 | 19:00 | Beach Tênis | Sesc Sorocaba | Sorocaba | Grátis | alta | [sesc](https://www.sescsp.org.br/programacao/beach-tenis-7) |
 | 2026-04-04 | 12:45 | Futevôlei — Com mediação de equipe Sesc. | Sesc Sorocaba | Sorocaba | Grátis | alta | [sesc](https://www.sescsp.org.br/programacao/futevolei-7) |
-| 2026-04-04 | 15:45 | Tênis de Mesa — Com mediação de equipe Sesc. | Sesc Sorocaba | Sorocaba | Grátis | alta | [sesc](https://www.sescsp.org.br/programacao/tenis-de-mesa-15) |
 | 2026-05-08 | 20:30 | Condicionamento Físico Aquático — Com educadores de atividades físico-esportivas | Sesc Sorocaba | Sorocaba | Grátis | alta | [sesc](https://www.sescsp.org.br/programacao/hidroginastica-11) |
 | 2026-05-08 | 11:00 | Esporte Adulto - Ginástica Para Todos — Com educadoras(es) do Sesc | Sesc Sorocaba | Sorocaba | Grátis | alta | [sesc](https://www.sescsp.org.br/programacao/esporte-adulto-ginastica-para-todos-6) |
 | 2026-05-12 | 19:30 | Práticas Aquáticas - 6 a 12 anos — Com educadores de atividades físico-esportivas | Sesc Sorocaba | Sorocaba | Grátis | alta | [sesc](https://www.sescsp.org.br/programacao/praticas-aquaticas-9) |
 | 2026-05-12 | 10:15 | Práticas Aquáticas - a partir de 12 anos — Com educadores de atividades físico-esportivas | Sesc Sorocaba | Sorocaba | Grátis | alta | [sesc](https://www.sescsp.org.br/programacao/praticas-aquaticas-10) |
-| 2026-05-23 | 11:30 | Esporte Adulto - Triatlon — Com educadores de atividades físico-esportivas | Sesc Sorocaba | Sorocaba | Grátis | alta | [sesc](https://www.sescsp.org.br/programacao/esporte-adulto-triatlon) |
 | 2026-05-29 | 10:00 | Exposição: Um olhar para o mundo - Adrianna eu | Centro Cultural SESI Sorocaba | Sorocaba | Grátis | alta | [sesi](https://www.sesisp.org.br/evento/5e086628-b080-46f7-8260-becbf5bd3acb/um-olhar-para-o-mundo) |
 | 2026-09-12 | 18:30 | Basquete misto — Com mediação de equipe Sesc. | Sesc Sorocaba | Sorocaba | Grátis | alta | [sesc](https://www.sescsp.org.br/programacao/basquete-11) |
 | 2026-09-12 | 18:30 | Futsal misto — Com mediação de equipe Sesc. | Sesc Sorocaba | Sorocaba | Grátis | alta | [sesc](https://www.sescsp.org.br/programacao/futsal-15) |
