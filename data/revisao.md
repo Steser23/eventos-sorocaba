@@ -1,6 +1,6 @@
 # Eventos para revisar
 
-Atualizado em 2026-12-29. 57 eventos futuros aguardando revisão.
+Atualizado em 2026-12-30. 52 eventos futuros aguardando revisão.
 Confiança **baixa** = data ou local incertos: confira na fonte antes de aprovar.
 
 | Data | Horário | Evento | Local | Cidade | Preço | Confiança | Fonte |
@@ -19,11 +19,6 @@ Confiança **baixa** = data ou local incertos: confira na fonte antes de aprovar
 | 2026-05-12 | 19:30 | Práticas Aquáticas - 6 a 12 anos — Com educadores de atividades físico-esportivas | Sesc Sorocaba | Sorocaba | Grátis | alta | [sesc](https://www.sescsp.org.br/programacao/praticas-aquaticas-9) |
 | 2026-05-12 | 10:15 | Práticas Aquáticas - a partir de 12 anos — Com educadores de atividades físico-esportivas | Sesc Sorocaba | Sorocaba | Grátis | alta | [sesc](https://www.sescsp.org.br/programacao/praticas-aquaticas-10) |
 | 2026-05-29 | 10:00 | Exposição: Um olhar para o mundo - Adrianna eu | Centro Cultural SESI Sorocaba | Sorocaba | Grátis | alta | [sesi](https://www.sesisp.org.br/evento/5e086628-b080-46f7-8260-becbf5bd3acb/um-olhar-para-o-mundo) |
-| 2026-09-29 | 21:30 | Esporte Adulto - Futevôlei — Com educadores de atividades físico-esportivas | Sesc Sorocaba | Sorocaba | Grátis | alta | [sesc](https://www.sescsp.org.br/programacao/clube-do-futevolei) |
-| 2026-09-29 | 21:30 | Esporte Adulto - Futsal — Com educadores de atividades físico-esportivas | Sesc Sorocaba | Sorocaba | Grátis | alta | [sesc](https://www.sescsp.org.br/programacao/esporte-adulto-futsal) |
-| 2026-09-29 | 11:00 | Esporte Criança - 6 a 10 anos — Com educadores de atividades físico-esportivas | Sesc Sorocaba | Sorocaba | Grátis | alta | [sesc](https://www.sescsp.org.br/programacao/esporte-crianca-15) |
-| 2026-09-29 | 20:00 | Esporte Jovem - Vôlei - 13 a 16 anos — Com educadores de atividades físico-esportivas | Sesc Sorocaba | Sorocaba | Grátis | alta | [sesc](https://www.sescsp.org.br/programacao/esporte-jovem-volei-6) |
-| 2026-09-29 | 12:00 | Tai Chi Chuan — Com educadores de atividades físico-esportivas | Sesc Sorocaba | Sorocaba | Grátis | alta | [sesc](https://www.sescsp.org.br/programacao/tai-chi-chuan-13) |
 | 2026-09-30 | 08:45 | Esporte Adulto - Corrida — Com educadores de atividades físico-esportivas | Sesc Sorocaba | Sorocaba | Grátis | alta | [sesc](https://www.sescsp.org.br/programacao/esporte-adulto-corrida-6) |
 | 2026-09-30 | 21:30 | Esporte Adulto - Futsal Feminino — Com educadores de atividades físico-esportivas | Sesc Sorocaba | Sorocaba | Grátis | alta | [sesc](https://www.sescsp.org.br/programacao/esporte-adulto-futsal-feminino-6) |
 | 2026-09-30 | 18:30 | Esporte Criança - 3 a 6 anos — Com educadores de atividades físico-esportivas | Sesc Sorocaba | Sorocaba | Grátis | alta | [sesc](https://www.sescsp.org.br/programacao/esporte-crianca-14) |
