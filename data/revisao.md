@@ -1,23 +1,10 @@
 # Eventos para revisar
 
-Atualizado em 2026-12-31. 44 eventos futuros aguardando revisão.
+Atualizado em 2027-01-01. 29 eventos futuros aguardando revisão.
 Confiança **baixa** = data ou local incertos: confira na fonte antes de aprovar.
 
 | Data | Horário | Evento | Local | Cidade | Preço | Confiança | Fonte |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2024-01-02 | 21:30 | Esporte Adulto - Vôlei — Com educadores de atividades físico-esportivas | Sesc Sorocaba | Sorocaba | Grátis | alta | [sesc](https://www.sescsp.org.br/programacao/esporte-adulto-volei-5) |
-| 2024-01-02 | 20:00 | Esporte Jovem - Futsal - 13 a 16 anos — Com educadores de atividades físico-esportivas | Sesc Sorocaba | Sorocaba | Grátis | alta | [sesc](https://www.sescsp.org.br/programacao/esporte-jovem-futsal-4) |
-| 2024-01-02 | 21:30 | Ginástica Multifuncional — Com educadores de atividades físico-esportivas | Sesc Sorocaba | Sorocaba | Grátis | alta | [sesc](https://www.sescsp.org.br/programacao/ginastica-multifuncional-15) |
-| 2024-01-03 | 20:00 | Esporte Jovem - Basquete - 13 a 16 anos — Com educadores de atividades físico-esportivas | Sesc Sorocaba | Sorocaba | Grátis | alta | [sesc](https://www.sescsp.org.br/programacao/esporte-jovem-basquete-7) |
-| 2024-01-03 | 16:30 | Esporte Jovem – Futevôlei - 13 a 16 anos — Com educadores de atividades físico-esportivas | Sesc Sorocaba | Sorocaba | Grátis | alta | [sesc](https://www.sescsp.org.br/programacao/esporte-jovem-futevolei) |
-| 2025-01-03 | 21:30 | Esporte Adulto - Basquete — Com educadores de atividades físico-esportivas | Sesc Sorocaba | Sorocaba | Grátis | alta | [sesc](https://www.sescsp.org.br/programacao/esporte-adulto-basquete-4) |
-| 2025-07-10 | 21:00 | Yoga — Com educadores de atividades físico-esportivas | Sesc Sorocaba | Sorocaba | Grátis | alta | [sesc](https://www.sescsp.org.br/programacao/yoga-21) |
-| 2026-04-03 | 19:00 | Beach Tênis | Sesc Sorocaba | Sorocaba | Grátis | alta | [sesc](https://www.sescsp.org.br/programacao/beach-tenis-7) |
-| 2026-04-04 | 12:45 | Futevôlei — Com mediação de equipe Sesc. | Sesc Sorocaba | Sorocaba | Grátis | alta | [sesc](https://www.sescsp.org.br/programacao/futevolei-7) |
-| 2026-05-08 | 20:30 | Condicionamento Físico Aquático — Com educadores de atividades físico-esportivas | Sesc Sorocaba | Sorocaba | Grátis | alta | [sesc](https://www.sescsp.org.br/programacao/hidroginastica-11) |
-| 2026-05-08 | 11:00 | Esporte Adulto - Ginástica Para Todos — Com educadoras(es) do Sesc | Sesc Sorocaba | Sorocaba | Grátis | alta | [sesc](https://www.sescsp.org.br/programacao/esporte-adulto-ginastica-para-todos-6) |
-| 2026-05-12 | 19:30 | Práticas Aquáticas - 6 a 12 anos — Com educadores de atividades físico-esportivas | Sesc Sorocaba | Sorocaba | Grátis | alta | [sesc](https://www.sescsp.org.br/programacao/praticas-aquaticas-9) |
-| 2026-05-12 | 10:15 | Práticas Aquáticas - a partir de 12 anos — Com educadores de atividades físico-esportivas | Sesc Sorocaba | Sorocaba | Grátis | alta | [sesc](https://www.sescsp.org.br/programacao/praticas-aquaticas-10) |
 | 2026-05-29 | 10:00 | Exposição: Um olhar para o mundo - Adrianna eu | Centro Cultural SESI Sorocaba | Sorocaba | Grátis | alta | [sesi](https://www.sesisp.org.br/evento/5e086628-b080-46f7-8260-becbf5bd3acb/um-olhar-para-o-mundo) |
 | 2026-10-10 | 21:30 | Sinfonia — Com Pierre Souza Fonseca, artista visual | Sesc Sorocaba | Sorocaba | Grátis | alta | [sesc](https://www.sescsp.org.br/programacao/sinfonia-2) |
 | 2026-11-19 | 12:00 | O Pequeno Príncipe – 80 Anos | Iguatemi Esplanada, Ala Sul | Votorantim | R$ 20 a R$ 50 | baixa | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-19-11) |
@@ -29,12 +16,10 @@ Confiança **baixa** = data ou local incertos: confira na fonte antes de aprovar
 | 2026-12-24 | 10:00 | Quando a arte toca a alma, o desenho ganha vida | Pátio Cianê Shopping | Sorocaba | Grátis | alta | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-24-12) |
 | 2026-12-24 | 10:00 | Universos Suspensos | Pátio Cianê Shopping | Sorocaba | Grátis | alta | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-24-12) |
 | 2026-12-24 | 08:00 | Visitação ao Presépio da Catedral Metropolitana | Catedral Metropolitana de Nossa Senhora da Ponte | Sorocaba | Grátis | alta | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-24-12) |
-| 2026-12-29 | 10:00 | Brasil: Fauna e Biomas | Externo Teatro Sorocaba | Sorocaba | Grátis | baixa | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-29-12) |
 | 2026-12-29 | 10:00 | Croma Trama – Poética de La Materia | Pátio Cianê Shopping, Bloco B, piso 1 | Sorocaba | Grátis | baixa | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-29-12) |
 | 2026-12-29 | 12:00 | O Pequeno Príncipe – 80 Anos | Iguatemi Esplanada, Ala Sul, piso terraço, Espaço de Eventos | Votorantim | A partir de R$ 20 | baixa | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-29-12) |
 | 2026-12-29 | 10:00 | Quando a arte toca a alma, o desenho ganha vida | Pátio Cianê Shopping, Bloco B, piso 1 | Sorocaba | Grátis | baixa | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-29-12) |
 | 2026-12-29 | 10:00 | Universos Suspensos | Pátio Cianê Shopping, Bloco B, piso 1 | Sorocaba | Grátis | baixa | [band](https://www.band.com.br/entretenimento/agenda-sorocaba-29-12) |
-| 2026-12-31 | 18:10 | Brasil: Fauna e Biomas | SESI Sorocaba | Sorocaba | Grátis | alta | [sesi](https://www.sesisp.org.br/evento/44a45810-219e-445c-a666-b584bafeaa0e/brasil-fauna-e-biomas) |
 | 2027-01-10 | 15:00 | Oficina Pequenas publicações, grandes ideias | SESI Sorocaba - Foyer Teatro SESI Sorocaba - Espaço Oficinas | Sorocaba | Grátis | alta | [sesi](https://www.sesisp.org.br/evento/a6d22bcd-d09a-4598-a568-8a87f635165f/pequenas-publicacoes-grandes-ideias) |
 | 2027-01-14 | 15:00 | O Mundo Colorido dos Alimentos | Teatro do SESI Sorocaba | Sorocaba | Grátis | alta | [sesi](https://www.sesisp.org.br/evento/6e093851-69bb-4882-af24-a481fb0b823b/o-mundo-colorido-dos-alimentos) |
 | 2027-01-14 | 14:00 | Oficina Um mundo inventado por muitas mãos | SESI Sorocaba | Sorocaba | Grátis | alta | [sesi](https://www.sesisp.org.br/evento/20be0a31-9a4c-4556-a13e-3ae946e041b2/um-mundo-inventado-por-muitas-maos) |
